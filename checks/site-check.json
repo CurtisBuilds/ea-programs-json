@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-11-29T16:24:23.357Z",
-  "finished_at": "2026-11-29T16:26:28.806Z",
+  "ran_at": "2026-11-30T08:10:42.158Z",
+  "finished_at": "2026-11-30T08:13:01.145Z",
   "feed_rows": 351,
   "pages_checked": 63,
-  "cards_expected": 211,
-  "cards_seen": 211,
+  "cards_expected": 208,
+  "cards_seen": 208,
   "high": 0,
   "medium": 0,
   "problems": [],
@@ -305,8 +305,8 @@
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
-      "expected": 22,
-      "cards": 22,
+      "expected": 19,
+      "cards": 19,
       "problems": 0
     },
     {
