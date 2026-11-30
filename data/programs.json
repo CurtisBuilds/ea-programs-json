@@ -94,7 +94,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-646",
     "SessionDates": "2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25,2027-02-01",
     "is_cancelled": false,
-    "updated_price": "104.00",
+    "updated_price": "91.00",
     "pageIdentifyer": "alliston",
     "StaticPriceText": null
   },
@@ -1249,7 +1249,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-647",
     "SessionDates": "2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25,2027-02-01",
     "is_cancelled": false,
-    "updated_price": "136.00",
+    "updated_price": "119.00",
     "pageIdentifyer": "brampton",
     "StaticPriceText": null
   },
@@ -1909,7 +1909,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-458",
     "SessionDates": "2026-09-28,2026-10-05,2026-10-19,2026-11-09,2026-11-16,2026-11-23,2026-11-30",
     "is_cancelled": false,
-    "updated_price": "9.00",
+    "updated_price": null,
     "pageIdentifyer": "cannington",
     "StaticPriceText": null
   },
@@ -2627,7 +2627,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-563",
     "SessionDates": "2026-11-02,2026-11-09,2026-11-16,2026-11-23,2026-11-30,2027-01-04,2027-01-11,2027-01-18",
     "is_cancelled": false,
-    "updated_price": "52.00",
+    "updated_price": "39.00",
     "pageIdentifyer": "courtice",
     "StaticPriceText": null
   },
@@ -4010,7 +4010,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-650",
     "SessionDates": "2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25,2027-02-01",
     "is_cancelled": false,
-    "updated_price": "120.00",
+    "updated_price": "105.00",
     "pageIdentifyer": "keswick",
     "StaticPriceText": null
   },
@@ -4142,7 +4142,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-630",
     "SessionDates": "2026-11-23,2026-11-30,2026-12-07,2026-12-14",
     "is_cancelled": false,
-    "updated_price": "45.00",
+    "updated_price": "30.00",
     "pageIdentifyer": "lakefield",
     "StaticPriceText": null
   },
@@ -4765,7 +4765,7 @@
     "RegisterLink": "https://elevationathletics.ca/register/?program=EA-PROGRAM-576",
     "SessionDates": "2026-11-02,2026-11-09,2026-11-16,2026-11-23,2026-11-30,2026-12-07,2026-12-14",
     "is_cancelled": false,
-    "updated_price": "75.00",
+    "updated_price": "50.00",
     "pageIdentifyer": "newmarket",
     "StaticPriceText": null
   },
@@ -5029,7 +5029,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-628",
     "SessionDates": "2026-11-23,2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25",
     "is_cancelled": false,
-    "updated_price": "105.00",
+    "updated_price": "90.00",
     "pageIdentifyer": "newmarket",
     "StaticPriceText": null
   },
@@ -6836,7 +6836,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-648",
     "SessionDates": "2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25,2027-02-01",
     "is_cancelled": false,
-    "updated_price": "120.00",
+    "updated_price": "105.00",
     "pageIdentifyer": "richmond-hill",
     "StaticPriceText": null
   },
@@ -7001,7 +7001,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-627",
     "SessionDates": "2026-11-23,2026-11-30,2026-12-07,2026-12-14,2027-01-04,2027-01-11,2027-01-18,2027-01-25",
     "is_cancelled": false,
-    "updated_price": "91.00",
+    "updated_price": "78.00",
     "pageIdentifyer": "ridgeway",
     "StaticPriceText": null
   },
@@ -8146,7 +8146,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-629",
     "SessionDates": "2026-11-23,2026-11-30,2027-01-04,2027-01-11,2027-01-18,2027-01-25",
     "is_cancelled": false,
-    "updated_price": "65.00",
+    "updated_price": "52.00",
     "pageIdentifyer": "whitby",
     "StaticPriceText": null
   },
@@ -8212,7 +8212,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-426",
     "SessionDates": "2026-09-14,2026-09-21,2026-09-28,2026-10-05,2026-10-19,2026-11-02,2026-11-09,2026-11-16,2026-11-23,2026-11-30",
     "is_cancelled": false,
-    "updated_price": "13.00",
+    "updated_price": null,
     "pageIdentifyer": "whitby",
     "StaticPriceText": null
   },
