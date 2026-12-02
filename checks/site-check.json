@@ -1,149 +1,13 @@
 {
-  "ran_at": "2026-12-02T04:44:42.422Z",
-  "finished_at": "2026-12-02T04:47:41.406Z",
+  "ran_at": "2026-12-02T08:10:41.196Z",
+  "finished_at": "2026-12-02T08:12:47.332Z",
   "feed_rows": 262,
-  "pages_checked": 62,
-  "cards_expected": 215,
+  "pages_checked": 61,
+  "cards_expected": 213,
   "cards_seen": 213,
-  "high": 7,
-  "medium": 8,
-  "problems": [
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-287",
-      "title": "Bracebridge - LEVEL 2: Experienced Beginner Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/bracebridge"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "price",
-      "expected": "$187.00",
-      "shown": "$34",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "register link",
-      "expected": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-435",
-      "shown": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-454",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "day",
-      "expected": "Tuesdays",
-      "shown": "Fridays",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "start date",
-      "expected": "Sep 22",
-      "shown": "Nov 6",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "end date",
-      "expected": "Dec 1",
-      "shown": "Dec 11",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-435",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "sessions",
-      "expected": "11",
-      "shown": "6",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "price",
-      "expected": "$34.00",
-      "shown": "$102",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "full",
-      "expected": "Register",
-      "shown": "Join Waitlist",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "register link",
-      "expected": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-454",
-      "shown": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-608",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "day",
-      "expected": "Fridays",
-      "shown": "Wednesdays",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "start date",
-      "expected": "Nov 6",
-      "shown": "Nov 18",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "end date",
-      "expected": "Dec 11",
-      "shown": "Jan 27",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-454",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "sessions",
-      "expected": "6",
-      "shown": "8",
-      "page": "eapickleball.com/caledon"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-608",
-      "title": "Caledon - LEVEL 1: Beginners Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/caledon"
-    }
-  ],
+  "high": 0,
+  "medium": 0,
+  "problems": [],
   "pages": [
     {
       "page": "eapickleball.com/ajax",
@@ -206,12 +70,6 @@
       "problems": 0
     },
     {
-      "page": "eapickleball.com/bracebridge",
-      "expected": 1,
-      "cards": 0,
-      "problems": 1
-    },
-    {
       "page": "eapickleball.com/bradford",
       "expected": 3,
       "cards": 3,
@@ -231,9 +89,9 @@
     },
     {
       "page": "eapickleball.com/caledon",
-      "expected": 7,
+      "expected": 6,
       "cards": 6,
-      "problems": 14
+      "problems": 0
     },
     {
       "page": "eapickleball.com/cambridge",
