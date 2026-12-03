@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-02T08:10:41.196Z",
-  "finished_at": "2026-12-02T08:12:47.332Z",
+  "ran_at": "2026-12-03T08:10:57.528Z",
+  "finished_at": "2026-12-03T08:13:33.201Z",
   "feed_rows": 262,
   "pages_checked": 61,
-  "cards_expected": 213,
-  "cards_seen": 213,
+  "cards_expected": 210,
+  "cards_seen": 210,
   "high": 0,
   "medium": 0,
   "problems": [],
@@ -125,8 +125,8 @@
     },
     {
       "page": "eapickleball.com/coquitlam",
-      "expected": 5,
-      "cards": 5,
+      "expected": 4,
+      "cards": 4,
       "problems": 0
     },
     {
@@ -275,14 +275,14 @@
     },
     {
       "page": "eapickleball.com/port-perry",
-      "expected": 3,
-      "cards": 3,
+      "expected": 2,
+      "cards": 2,
       "problems": 0
     },
     {
       "page": "eapickleball.com/prince-george",
-      "expected": 6,
-      "cards": 6,
+      "expected": 5,
+      "cards": 5,
       "problems": 0
     },
     {
