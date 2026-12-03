@@ -787,7 +787,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-322",
     "SessionDates": "2026-09-24,2026-10-08,2026-10-22,2026-11-05,2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-10",
     "is_cancelled": false,
-    "updated_price": "30.00",
+    "updated_price": "15.00",
     "pageIdentifyer": "bancroft",
     "StaticPriceText": null
   },
@@ -1018,7 +1018,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-644",
     "SessionDates": "2026-12-03,2027-01-07,2027-01-14,2027-01-21,2027-01-28,2027-02-04,2027-02-11,2027-02-18",
     "is_cancelled": false,
-    "updated_price": "104.00",
+    "updated_price": "91.00",
     "pageIdentifyer": "bowmanville",
     "StaticPriceText": null
   },
@@ -1216,7 +1216,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-619",
     "SessionDates": "2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14,2027-01-21,2027-01-28,2027-02-04",
     "is_cancelled": false,
-    "updated_price": "136.00",
+    "updated_price": "119.00",
     "pageIdentifyer": "brampton",
     "StaticPriceText": null
   },
@@ -2528,7 +2528,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-592",
     "SessionDates": "2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14",
     "is_cancelled": false,
-    "updated_price": "75.00",
+    "updated_price": "60.00",
     "pageIdentifyer": "cornwall",
     "StaticPriceText": null
   },
@@ -4109,7 +4109,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-586",
     "SessionDates": "2026-11-05,2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-10,2026-12-17,2027-01-07",
     "is_cancelled": false,
-    "updated_price": "52.00",
+    "updated_price": "39.00",
     "pageIdentifyer": "lakefield",
     "StaticPriceText": null
   },
@@ -7661,7 +7661,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-645",
     "SessionDates": "2026-11-26,2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14,2027-01-21,2027-01-28",
     "is_cancelled": false,
-    "updated_price": "91.00",
+    "updated_price": "78.00",
     "pageIdentifyer": "st-catharines",
     "StaticPriceText": null
   },
@@ -8442,7 +8442,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-554",
     "SessionDates": "2026-10-08,2026-10-15,2026-10-22,2026-10-29,2026-11-05,2026-11-12,2026-11-26,2026-12-03,2026-12-10",
     "is_cancelled": false,
-    "updated_price": "26.00",
+    "updated_price": "13.00",
     "pageIdentifyer": "wasaga-beach",
     "StaticPriceText": null
   },
