@@ -3016,7 +3016,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-08",
-    "TotalPrice": "TBD",
+    "TotalPrice": 67.00,
     "ListingCode": "EA-PROGRAM-514",
     "LocationLink": "https://maps.app.goo.gl/79reeB8JpP23ucmi8",
     "LocationName": "Georgina Ice Palace",
@@ -3025,7 +3025,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "georgina",
-    "StaticPriceText": "TBD"
+    "StaticPriceText": "67.00"
   },
   {
     "Day": "Fridays",
@@ -3082,7 +3082,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-02-19",
-    "TotalPrice": "TBD",
+    "TotalPrice": 67.00,
     "ListingCode": "EA-PROGRAM-516",
     "LocationLink": "https://maps.app.goo.gl/79reeB8JpP23ucmi8",
     "LocationName": "Georgina Ice Palace",
@@ -3091,7 +3091,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "georgina",
-    "StaticPriceText": "TBD"
+    "StaticPriceText": "67.00"
   },
   {
     "Day": "Fridays",
@@ -3115,7 +3115,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-08",
-    "TotalPrice": "TBD",
+    "TotalPrice": 67.00,
     "ListingCode": "EA-PROGRAM-515",
     "LocationLink": "https://maps.app.goo.gl/79reeB8JpP23ucmi8",
     "LocationName": "Georgina Ice Palace",
@@ -3124,7 +3124,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "georgina",
-    "StaticPriceText": "TBD"
+    "StaticPriceText": "67.00"
   },
   {
     "Day": "Fridays",
@@ -3148,7 +3148,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-02-19",
-    "TotalPrice": "TBD",
+    "TotalPrice": 67.00,
     "ListingCode": "EA-PROGRAM-517",
     "LocationLink": "https://maps.app.goo.gl/79reeB8JpP23ucmi8",
     "LocationName": "Georgina Ice Palace",
@@ -3157,7 +3157,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "georgina",
-    "StaticPriceText": "TBD"
+    "StaticPriceText": "67.00"
   },
   {
     "Day": "Fridays",
