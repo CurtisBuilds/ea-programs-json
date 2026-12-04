@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-04T08:10:34.397Z",
-  "finished_at": "2026-12-04T08:12:38.200Z",
-  "feed_rows": 266,
+  "ran_at": "2026-12-04T16:08:28.657Z",
+  "finished_at": "2026-12-04T16:10:30.722Z",
+  "feed_rows": 271,
   "pages_checked": 62,
-  "cards_expected": 211,
-  "cards_seen": 211,
+  "cards_expected": 216,
+  "cards_seen": 216,
   "high": 0,
   "medium": 0,
   "problems": [],
@@ -215,8 +215,8 @@
     },
     {
       "page": "eapickleball.com/lakefield",
-      "expected": 4,
-      "cards": 4,
+      "expected": 8,
+      "cards": 8,
       "problems": 0
     },
     {
@@ -377,8 +377,8 @@
     },
     {
       "page": "eapickleball.com/winnipeg",
-      "expected": 1,
-      "cards": 1,
+      "expected": 2,
+      "cards": 2,
       "problems": 0
     }
   ]
