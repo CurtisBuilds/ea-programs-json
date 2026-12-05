@@ -3887,7 +3887,7 @@
   },
   {
     "Day": "Wednesdays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/soccer/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "8:00 - 9:00 PM",
@@ -3915,12 +3915,12 @@
     "SessionDates": "2027-01-13,2027-01-20,2027-01-27,2027-02-03,2027-02-10,2027-02-17,2027-02-24,2027-03-03,2027-03-10,2027-03-24",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "soccer",
     "StaticPriceText": "99.30"
   },
   {
     "Day": "Wednesdays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/soccer/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "6:00 - 7:00 PM",
@@ -3948,12 +3948,12 @@
     "SessionDates": "2027-01-13,2027-01-20,2027-01-27,2027-02-03,2027-02-10,2027-02-17,2027-02-24,2027-03-03,2027-03-10,2027-03-24",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "soccer",
     "StaticPriceText": "99.30"
   },
   {
     "Day": "Wednesdays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/soccer/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "7:00 - 8:00 PM",
@@ -3981,12 +3981,12 @@
     "SessionDates": "2027-01-13,2027-01-20,2027-01-27,2027-02-03,2027-02-10,2027-02-17,2027-02-24,2027-03-03,2027-03-10,2027-03-24",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "soccer",
     "StaticPriceText": "99.30"
   },
   {
     "Day": "Mondays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/tennis/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "7:00 - 8:00 PM",
@@ -4014,12 +4014,12 @@
     "SessionDates": "2027-01-11,2027-01-18,2027-01-25,2027-02-01,2027-02-08,2027-02-22,2027-03-01,2027-03-08,2027-03-22",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "tennis",
     "StaticPriceText": "89.37"
   },
   {
     "Day": "Mondays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/tennis/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "6:00 - 7:00 PM",
@@ -4047,12 +4047,12 @@
     "SessionDates": "2027-01-11,2027-01-18,2027-01-25,2027-02-01,2027-02-08,2027-02-22,2027-03-01,2027-03-08,2027-03-22",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "tennis",
     "StaticPriceText": "89.37"
   },
   {
     "Day": "Mondays",
-    "URL": "elevationathletics.ca/innisfil",
+    "URL": "https://elevationathletics.ca/tennis/innisfil/",
     "age": null,
     "City": "Innisfil",
     "Time": "8:00 - 9:00 PM",
@@ -4080,7 +4080,7 @@
     "SessionDates": "2027-01-11,2027-01-18,2027-01-25,2027-02-01,2027-02-08,2027-02-22,2027-03-01,2027-03-08,2027-03-22",
     "is_cancelled": false,
     "updated_price": null,
-    "pageIdentifyer": "innisfil",
+    "pageIdentifyer": "tennis",
     "StaticPriceText": "104"
   },
   {
