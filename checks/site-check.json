@@ -1,68 +1,13 @@
 {
-  "ran_at": "2026-12-05T08:10:30.345Z",
-  "finished_at": "2026-12-05T08:13:00.243Z",
+  "ran_at": "2026-12-05T16:28:01.604Z",
+  "finished_at": "2026-12-05T16:30:14.253Z",
   "feed_rows": 285,
-  "pages_checked": 66,
+  "pages_checked": 68,
   "cards_expected": 246,
-  "cards_seen": 240,
-  "high": 6,
+  "cards_seen": 246,
+  "high": 0,
   "medium": 0,
-  "problems": [
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-668",
-      "title": "Innisfil - Soccer Skills (11 - 12 yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-666",
-      "title": "Innisfil - Soccer Skills (7 - 8 yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-667",
-      "title": "Innisfil - Soccer Skills (9 - 10 yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-659",
-      "title": "Innisfil - Tennis Basics (11+ yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-658",
-      "title": "Innisfil - Tennis Basics (8 - 10 yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-660",
-      "title": "Innisfil - Tennis Basics (Adult)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/innisfil"
-    }
-  ],
+  "problems": [],
   "pages": [
     {
       "page": "eapickleball.com/ajax",
@@ -258,9 +203,21 @@
     },
     {
       "page": "elevationathletics.ca/innisfil",
-      "expected": 18,
+      "expected": 12,
       "cards": 12,
-      "problems": 6
+      "problems": 0
+    },
+    {
+      "page": "elevationathletics.ca/soccer/innisfil",
+      "expected": 3,
+      "cards": 3,
+      "problems": 0
+    },
+    {
+      "page": "elevationathletics.ca/tennis/innisfil",
+      "expected": 3,
+      "cards": 3,
+      "problems": 0
     },
     {
       "page": "elevationathletics.ca/volleyball/innisfil",
