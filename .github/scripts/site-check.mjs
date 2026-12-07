@@ -34,9 +34,22 @@ for (const r of rows) {
 }
 
 const browser = await chromium.launch();
-const ctx = await browser.newContext({ viewport: { width: 1280, height: 1000 }, userAgent: "EA-site-check (+nightly; read-only)" });
+const newCtx = () => browser.newContext({ viewport: { width: 1280, height: 1000 }, userAgent: "EA-site-check (+nightly; read-only)" });
+let ctx = await newCtx();
 const results = [];
 const problems = [];
+
+// Retries (Kurt 2026-12-06, after false alarms on Dec 5-6: a bot-check page and a mid-load
+// navigation on GitHub's runners). A page with any HIGH problem is re-read up to 2 more times,
+// after a pause and in a fresh browser session; the best attempt is reported. Real problems
+// persist across retries, so they are still reported. Budget: at most RETRY_BUDGET pages get
+// retries per run, so a genuine site-wide outage is not slowed down 68 times over.
+// Worst case: 8 pages × (40 s of waits + 2 extra reads of ≤ ~65 s) ≈ 23 min on top of the
+// normal ~4 min run; the workflow allows 40 min.
+const RETRY_WAITS_MS = [10000, 30000];
+const RETRY_BUDGET = 8;
+let retryPagesUsed = 0;
+const CHALLENGE = /robot challenge|just a moment|attention required|verify you are human|access denied|captcha/i;
 
 async function readPage(url, nExpected) {
   const page = await ctx.newPage();
@@ -58,25 +71,28 @@ async function readPage(url, nExpected) {
     await page.waitForTimeout(800);
     cards = await page.evaluate(extractCards);
     const text = await page.evaluate(pageTextProblems);
-    return { status, finalUrl: page.url(), cards, text, pageFeed };
+    const title = await page.title().catch(() => "");
+    return { status, finalUrl: page.url(), cards, text, pageFeed, title };
   } finally {
     await page.close();
   }
 }
 
-for (const [u, expected] of pages) {
+// One attempt at one page → its problems (never throws).
+async function attemptPage(u, expected) {
   const url = `https://${u}/`;
-  let res = null, err = null;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    try {
-      res = await readPage(url, expected.length);
-      if (res.status < 400 && (res.cards.length > 0 || expected.length === 0)) break;
-    } catch (e) { err = String(e?.message || e); res = null; }
+  let res;
+  try { res = await readPage(url, expected.length); }
+  catch (e) {
+    const err = String(e?.message || e);
+    return { found: [{ severity: "high", page: u, program: null, title: null, field: "page", expected: "loads", shown: err }],
+             row: { page: u, expected: expected.length, cards: 0, error: err } };
   }
-  if (!res) {
-    problems.push({ severity: "high", page: u, program: null, title: null, field: "page", expected: "loads", shown: err || "failed" });
-    results.push({ page: u, expected: expected.length, cards: 0, error: err });
-    continue;
+  // A bot-check page answered instead of the site: say so plainly rather than listing every card as missing.
+  if (CHALLENGE.test(res.title || "") && res.cards.length === 0 && expected.length > 0) {
+    const shown = `checker was served a bot-check page ("${res.title}") instead of the site`;
+    return { found: [{ severity: "high", page: u, program: null, title: null, field: "page", expected: "the real page", shown }],
+             row: { page: u, expected: expected.length, cards: 0, error: shown } };
   }
   // Compare against the exact feed the page used, when we caught it (avoids
   // false alarms if a publish lands mid-run).
@@ -84,8 +100,29 @@ for (const [u, expected] of pages) {
   const found = comparePage(source, res.cards).map((p) => ({ ...p, page: u }));
   if (res.status >= 400) found.push({ severity: "high", page: u, program: null, title: null, field: "page", expected: "HTTP 200", shown: `HTTP ${res.status}` });
   for (const t of res.text) found.push({ severity: "medium", page: u, program: null, title: null, field: "page text", expected: "no broken text", shown: t });
-  problems.push(...found);
-  results.push({ page: u, expected: source.length, cards: res.cards.length, problems: found.length });
+  return { found, row: { page: u, expected: source.length, cards: res.cards.length, problems: found.length } };
+}
+const highCount = (a) => a.found.filter((p) => p.severity === "high").length;
+
+let retriedPages = 0, clearedByRetry = 0;
+for (const [u, expected] of pages) {
+  let best = await attemptPage(u, expected);
+  let attempts = 1;
+  if (highCount(best) > 0 && retryPagesUsed < RETRY_BUDGET) {
+    retryPagesUsed++; retriedPages++;
+    for (const wait of RETRY_WAITS_MS) {
+      if (highCount(best) === 0) break;
+      await new Promise((r) => setTimeout(r, wait));
+      await ctx.close().catch(() => {});
+      ctx = await newCtx();                       // fresh session: no cookies from a challenge page
+      const again = await attemptPage(u, expected);
+      attempts++;
+      if (highCount(again) < highCount(best)) best = again;
+    }
+    if (highCount(best) === 0) clearedByRetry++;
+  }
+  problems.push(...best.found);
+  results.push({ ...best.row, attempts });
 }
 await browser.close();
 
@@ -127,6 +164,8 @@ const summary = {
   cards_expected: results.reduce((n, r) => n + r.expected, 0),
   cards_seen: results.reduce((n, r) => n + r.cards, 0),
   high, medium,
+  retried_pages: retriedPages,
+  cleared_by_retry: clearedByRetry,
   problems: problems.slice(0, 500),
   pages: results,
 };
@@ -135,7 +174,8 @@ fs.writeFileSync(`${OUT_DIR}/site-check.json`, JSON.stringify(summary, null, 2))
 
 const line = (p) => `| ${p.severity} | ${p.page ?? ""} | ${p.program ?? ""} | ${(p.title ?? "").replace(/\|/g, "/")} | ${p.field} | ${String(p.expected).replace(/\|/g, "/")} | ${String(p.shown).replace(/\|/g, "/")} |`;
 const md = [
-  `**Website check ${today}:** ${summary.pages_checked} pages, ${summary.cards_seen}/${summary.cards_expected} cards. ${high} high, ${medium} medium.`,
+  `**Website check ${today}:** ${summary.pages_checked} pages, ${summary.cards_seen}/${summary.cards_expected} cards. ${high} high, ${medium} medium.` +
+    (retriedPages ? ` Re-checked ${retriedPages} page(s) after a pause; ${clearedByRetry} were fine on re-check.` : ""),
   "",
   problems.length ? "| Severity | Page | Program | Title | Field | Should be | Website shows |\n|---|---|---|---|---|---|---|\n" + problems.slice(0, 60).map(line).join("\n") : "No problems found.",
   problems.length > 60 ? `\n…and ${problems.length - 60} more in checks/site-check.json.` : "",
