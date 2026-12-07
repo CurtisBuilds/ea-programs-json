@@ -30,8 +30,8 @@ concurrency:
 
 jobs:
   check:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    runs-on: ubuntu-latest
+    timeout-minutes: 40   # retries of failing pages can add up to ~23 min (site-check.mjs)
     steps:
       - uses: actions/checkout@v4
 
