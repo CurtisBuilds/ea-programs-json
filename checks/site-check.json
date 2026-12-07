@@ -1,421 +1,491 @@
 {
-  "ran_at": "2026-12-07T08:10:37.321Z",
-  "finished_at": "2026-12-07T08:12:51.254Z",
-  "feed_rows": 285,
+  "ran_at": "2026-12-07T20:54:31.297Z",
+  "finished_at": "2026-12-07T20:56:53.384Z",
+  "feed_rows": 287,
   "pages_checked": 68,
-  "cards_expected": 246,
-  "cards_seen": 246,
+  "cards_expected": 248,
+  "cards_seen": 248,
   "high": 0,
   "medium": 0,
+  "retried_pages": 0,
+  "cleared_by_retry": 0,
   "problems": [],
   "pages": [
     {
       "page": "eapickleball.com/ajax",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/alliston",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/almonte",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/arnprior",
-      "expected": 2,
-      "cards": 2,
-      "problems": 0
+      "expected": 3,
+      "cards": 3,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eabadminton.com/newmarket-and-aurora",
       "expected": 9,
       "cards": 9,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/aurora",
       "expected": 6,
       "cards": 6,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bancroft",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/barrie",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bowmanville",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bradford",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/brampton",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/brock",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/caledon",
-      "expected": 6,
-      "cards": 6,
-      "problems": 0
+      "expected": 7,
+      "cards": 7,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/cambridge",
       "expected": 7,
       "cards": 7,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/carleton-place",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/chilliwack",
       "expected": 5,
       "cards": 5,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/collingwood",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/colwood",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/coquitlam",
       "expected": 4,
       "cards": 4,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/cornwall",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/courtice",
-      "expected": 3,
-      "cards": 3,
-      "problems": 0
+      "expected": 5,
+      "cards": 5,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/erin",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/essa",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/fonthill",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eabadminton.com/georgina",
       "expected": 5,
       "cards": 5,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 7,
       "cards": 7,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/gravenhurst",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/guelph",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/haliburton",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/innisfil",
       "expected": 12,
       "cards": 12,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/soccer/innisfil",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/tennis/innisfil",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/volleyball/innisfil",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/kamloops",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/keswick",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/lakefield",
-      "expected": 8,
-      "cards": 8,
-      "problems": 0
+      "expected": 7,
+      "cards": 7,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/leduc",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/nanaimo",
       "expected": 4,
       "cards": 4,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/newmarket",
       "expected": 18,
       "cards": 18,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/newmarket",
       "expected": 5,
       "cards": 5,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/north-vancouver",
       "expected": 7,
       "cards": 7,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/oro-medonte",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/oshawa",
       "expected": 4,
       "cards": 4,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/ottawa",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/peterborough",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/port-colborne",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/port-perry",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/prince-george",
       "expected": 5,
       "cards": 5,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
       "expected": 19,
       "cards": 19,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/richmond-hill",
-      "expected": 5,
-      "cards": 5,
-      "problems": 0
+      "expected": 4,
+      "cards": 4,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/ridgeway",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/sandford",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/st-catharines",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/stouffville",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/surrey",
       "expected": 4,
       "cards": 4,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/terrace",
       "expected": 6,
       "cards": 6,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/tiny",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/tottenham",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/truro",
       "expected": 1,
       "cards": 1,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/uxbridge",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/victoria",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/wasaga-beach",
       "expected": 3,
       "cards": 3,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/whitby",
       "expected": 5,
       "cards": 5,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/winnipeg",
       "expected": 2,
       "cards": 2,
-      "problems": 0
+      "problems": 0,
+      "attempts": 1
     }
   ]
 }
