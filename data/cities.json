@@ -515,7 +515,7 @@
     "CityID": 140,
     "PageURL": "https://eapickleball.com/clinton/",
     "Province": "ON",
-    "NearbyActive": "23,31,499,6",
+    "NearbyActive": "23,31,161,499",
     "facebook_link": "https://www.facebook.com/groups/241740038905741/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "35153"
   },
@@ -567,7 +567,7 @@
     "CityID": 557,
     "PageURL": "https://eapickleball.com/collingwood",
     "Province": "ON",
-    "NearbyActive": "21,37,4,181",
+    "NearbyActive": "21,37,4,161",
     "facebook_link": null,
     "newsletter_shortcode": null
   },
@@ -710,7 +710,7 @@
     "CityID": 143,
     "PageURL": "https://eapickleball.com/durham/",
     "Province": "ON",
-    "NearbyActive": "557,21,499,37",
+    "NearbyActive": "161,557,21,499",
     "facebook_link": "N/A",
     "newsletter_shortcode": "28720"
   },
@@ -970,7 +970,7 @@
     "CityID": 53,
     "PageURL": "https://eapickleball.com/hanover/",
     "Province": "ON",
-    "NearbyActive": "557,499,21,31",
+    "NearbyActive": "161,557,499,21",
     "facebook_link": "https://www.facebook.com/groups/703588235178307/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28808"
   },
@@ -1087,7 +1087,7 @@
     "CityID": 54,
     "PageURL": "https://eapickleball.com/kincardine/",
     "Province": "ON",
-    "NearbyActive": "557,31,499,21",
+    "NearbyActive": "161,557,31,499",
     "facebook_link": "https://www.facebook.com/groups/342167091929491/permalink/342167911929409/?mibextid=W9rl1R",
     "newsletter_shortcode": "29035"
   },
@@ -1308,7 +1308,7 @@
     "CityID": 152,
     "PageURL": "https://eapickleball.com/markdale/",
     "Province": "ON",
-    "NearbyActive": "557,21,37,181",
+    "NearbyActive": "161,557,21,37",
     "facebook_link": "https://www.facebook.com/groups/703588235178307/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "N/A"
   },
@@ -1707,7 +1707,7 @@
     "lat": 44.5678105,
     "lng": -80.9430094,
     "City": "Owen Sound",
-    "Active": 0,
+    "Active": 1,
     "CityID": 161,
     "PageURL": "https://eapickleball.com/owensound/",
     "Province": "ON",
@@ -1867,7 +1867,7 @@
     "CityID": 167,
     "PageURL": "https://eapickleball.com/port-elgin/",
     "Province": "ON",
-    "NearbyActive": "557,21,37,499",
+    "NearbyActive": "161,557,21,37",
     "facebook_link": "https://www.facebook.com/groups/921248999213775/?ref=share",
     "newsletter_shortcode": "29308"
   },
@@ -2543,7 +2543,7 @@
     "CityID": 177,
     "PageURL": "https://eapickleball.com/sudbury/",
     "Province": "ON",
-    "NearbyActive": "61,145,557,21",
+    "NearbyActive": "61,161,145,557",
     "facebook_link": "https://www.facebook.com/groups/2305247129912772/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "N/A"
   },
@@ -2907,7 +2907,7 @@
     "CityID": 183,
     "PageURL": "https://eapickleball.com/west-grey/",
     "Province": "ON",
-    "NearbyActive": "557,499,21,37",
+    "NearbyActive": "161,557,499,21",
     "facebook_link": "https://www.facebook.com/groups/703588235178307/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "N/A"
   },
@@ -2998,7 +2998,7 @@
     "CityID": 98,
     "PageURL": "https://eapickleball.com/winnipeg/",
     "Province": "MB",
-    "NearbyActive": "221,75,70,557",
+    "NearbyActive": "221,75,70,161",
     "facebook_link": "https://www.facebook.com/groups/810886621257667/?rdid=A7vJuk0j27zHNqPc&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fg%2F9Jjjv34aaNpbDcxP%2F#",
     "newsletter_shortcode": "31325"
   },
