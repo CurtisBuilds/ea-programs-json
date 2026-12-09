@@ -1513,7 +1513,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-635",
     "SessionDates": "2026-11-24,2026-12-01,2026-12-08,2026-12-15,2027-01-05,2027-01-12,2027-01-19,2027-01-26",
     "is_cancelled": false,
-    "updated_price": "102.00",
+    "updated_price": "85.00",
     "pageIdentifyer": "caledon",
     "StaticPriceText": null
   },
@@ -7956,7 +7956,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-636",
     "SessionDates": "2026-11-24,2026-12-01,2026-12-08,2026-12-15,2027-01-05,2027-01-12,2027-01-19,2027-01-26",
     "is_cancelled": false,
-    "updated_price": "90.00",
+    "updated_price": "75.00",
     "pageIdentifyer": "richmond-hill",
     "StaticPriceText": null
   },
