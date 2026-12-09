@@ -483,7 +483,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-13",
-    "TotalPrice": null,
+    "TotalPrice": 145,
     "ListingCode": "EA-PROGRAM-674",
     "LocationLink": "https://maps.app.goo.gl/nSPb6eeaKgtmzaXV8",
     "LocationName": "Stronach Aurora Recreation Complex",
@@ -492,7 +492,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "aurora",
-    "StaticPriceText": null
+    "StaticPriceText": "145"
   },
   {
     "Day": "Fridays",
@@ -516,7 +516,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-15",
-    "TotalPrice": null,
+    "TotalPrice": 145,
     "ListingCode": "EA-PROGRAM-679",
     "LocationLink": "https://maps.app.goo.gl/snvh2ukKNfuLyZzq8",
     "LocationName": "Aurora Family Leisure Complex",
@@ -525,7 +525,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "aurora",
-    "StaticPriceText": null
+    "StaticPriceText": "145"
   },
   {
     "Day": "Thursdays",
@@ -681,7 +681,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-13",
-    "TotalPrice": null,
+    "TotalPrice": 155,
     "ListingCode": "EA-PROGRAM-675",
     "LocationLink": "https://maps.app.goo.gl/nSPb6eeaKgtmzaXV8",
     "LocationName": "Stronach Aurora Recreation Complex",
@@ -690,7 +690,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "aurora",
-    "StaticPriceText": null
+    "StaticPriceText": "155"
   },
   {
     "Day": "Wednesdays",
@@ -7256,7 +7256,7 @@
     "fee_index": null,
     "Exceptions": "N/A",
     "Start Date": "2027-01-13",
-    "TotalPrice": null,
+    "TotalPrice": 136,
     "ListingCode": "EA-PROGRAM-715",
     "LocationLink": "https://maps.app.goo.gl/NsJsB5eJeQWc5EbL6",
     "LocationName": "Elgin West Community Centre",
@@ -7265,7 +7265,7 @@
     "is_cancelled": false,
     "updated_price": null,
     "pageIdentifyer": "richmond-hill",
-    "StaticPriceText": null
+    "StaticPriceText": "136"
   },
   {
     "Day": "Tuesdays",
