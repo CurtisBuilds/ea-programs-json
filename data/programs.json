@@ -3734,7 +3734,7 @@
     "MinAge": "11",
     "Prorate": false,
     "fee_url": null,
-    "is_full": true,
+    "is_full": false,
     "Category": "TS",
     "End Date": "2027-03-12",
     "Province": "ON",
