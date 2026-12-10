@@ -1,15 +1,24 @@
 {
-  "ran_at": "2026-12-09T22:36:15.147Z",
-  "finished_at": "2026-12-09T22:38:46.106Z",
+  "ran_at": "2026-12-10T08:11:04.467Z",
+  "finished_at": "2026-12-10T08:17:54.826Z",
   "feed_rows": 292,
-  "pages_checked": 71,
-  "cards_expected": 244,
-  "cards_seen": 245,
-  "high": 0,
+  "pages_checked": 70,
+  "cards_expected": 241,
+  "cards_seen": 241,
+  "high": 1,
   "medium": 1,
-  "retried_pages": 0,
-  "cleared_by_retry": 0,
+  "retried_pages": 6,
+  "cleared_by_retry": 5,
   "problems": [
+    {
+      "severity": "high",
+      "page": "eapickleball.com/grimsby",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
     {
       "severity": "medium",
       "program": null,
@@ -54,7 +63,7 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/aurora",
@@ -75,7 +84,7 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bolton",
@@ -135,8 +144,8 @@
     },
     {
       "page": "eapickleball.com/chilliwack",
-      "expected": 4,
-      "cards": 4,
+      "expected": 3,
+      "cards": 3,
       "problems": 0,
       "attempts": 1
     },
@@ -208,35 +217,28 @@
       "expected": 5,
       "cards": 5,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 7,
       "cards": 7,
       "problems": 0,
-      "attempts": 1
-    },
-    {
-      "page": "eapickleball.com/gravenhurst",
-      "expected": 1,
-      "cards": 1,
-      "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
-      "cards": 1,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/guelph",
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/haliburton",
@@ -324,8 +326,8 @@
     },
     {
       "page": "eapickleball.com/north-vancouver",
-      "expected": 5,
-      "cards": 5,
+      "expected": 4,
+      "cards": 4,
       "problems": 0,
       "attempts": 1
     },
