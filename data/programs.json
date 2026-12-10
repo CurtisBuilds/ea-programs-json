@@ -2205,7 +2205,7 @@
     "RegisterLink": "https://registration.teamsnap.com/form/77512",
     "SessionDates": "2026-09-23,2026-10-07,2026-10-14,2026-10-21,2026-10-28,2026-11-04,2026-11-18,2026-11-25,2026-12-02,2026-12-09",
     "is_cancelled": false,
-    "updated_price": "18.50",
+    "updated_price": null,
     "pageIdentifyer": "chilliwack",
     "StaticPriceText": null
   },
@@ -4998,7 +4998,7 @@
     "RegisterLink": "https://registration.teamsnap.com/form/83080",
     "SessionDates": "2026-11-04,2026-11-18,2026-11-25,2026-12-02,2026-12-09,2026-12-16",
     "is_cancelled": false,
-    "updated_price": "37.00",
+    "updated_price": "18.50",
     "pageIdentifyer": "nanaimo",
     "StaticPriceText": null
   },
@@ -6215,7 +6215,7 @@
     "RegisterLink": "https://registration.teamsnap.com/form/74833",
     "SessionDates": "2026-09-23,2026-10-07,2026-10-14,2026-10-21,2026-10-28,2026-11-04,2026-11-18,2026-11-25,2026-12-09",
     "is_cancelled": false,
-    "updated_price": "18.50",
+    "updated_price": null,
     "pageIdentifyer": "north-vancouver",
     "StaticPriceText": null
   },
@@ -8775,7 +8775,7 @@
     "RegisterLink": "https://registration.teamsnap.com/form/80684",
     "SessionDates": "2026-10-14,2026-10-21,2026-10-28,2026-11-04,2026-11-18,2026-11-25,2026-12-02,2026-12-09,2026-12-16",
     "is_cancelled": false,
-    "updated_price": "37.00",
+    "updated_price": "18.50",
     "pageIdentifyer": "terrace",
     "StaticPriceText": null
   },
