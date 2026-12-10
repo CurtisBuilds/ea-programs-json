@@ -1150,7 +1150,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-618",
     "SessionDates": "2026-11-18,2026-11-25,2026-12-02,2026-12-09,2026-12-16,2027-01-06,2027-01-13,2027-01-20",
     "is_cancelled": false,
-    "updated_price": "65.00",
+    "updated_price": "52.00",
     "pageIdentifyer": "bowmanville",
     "StaticPriceText": null
   },
@@ -6084,7 +6084,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-598",
     "SessionDates": "2026-11-04,2026-11-11,2026-11-18,2026-11-25,2026-12-02,2026-12-09,2026-12-16,2027-01-06",
     "is_cancelled": false,
-    "updated_price": "45.00",
+    "updated_price": "30.00",
     "pageIdentifyer": "newmarket",
     "StaticPriceText": null
   },
@@ -8022,7 +8022,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-617",
     "SessionDates": "2026-11-18,2026-12-02,2026-12-09,2027-01-06,2027-01-13,2027-01-20,2027-01-27,2027-02-03",
     "is_cancelled": false,
-    "updated_price": "90.00",
+    "updated_price": "75.00",
     "pageIdentifyer": "richmond-hill",
     "StaticPriceText": null
   },
