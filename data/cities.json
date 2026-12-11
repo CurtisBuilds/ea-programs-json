@@ -255,7 +255,7 @@
     "CityID": 61,
     "PageURL": "https://eapickleball.com/bracebridge/",
     "Province": "ON",
-    "NearbyActive": "145,4,231,555",
+    "NearbyActive": "145,153,4,231",
     "facebook_link": "https://www.facebook.com/groups/383481764396439/?ref=share&mibextid=wwXIfr&rdid=rF8yrZ4fVvkI9For&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fg%2F1644eg5Lbz%2F%3Fmibextid%3DwwXIfr",
     "newsletter_shortcode": "29788"
   },
@@ -567,7 +567,7 @@
     "CityID": 557,
     "PageURL": "https://eapickleball.com/collingwood",
     "Province": "ON",
-    "NearbyActive": "21,37,4,161",
+    "NearbyActive": "21,153,37,4",
     "facebook_link": null,
     "newsletter_shortcode": null
   },
@@ -762,7 +762,7 @@
     "CityID": 68,
     "PageURL": "https://eapickleball.com/emsdale/",
     "Province": "ON",
-    "NearbyActive": "61,145,231,4",
+    "NearbyActive": "61,145,231,153",
     "facebook_link": "N/A",
     "newsletter_shortcode": "N/A"
   },
@@ -892,7 +892,7 @@
     "CityID": 145,
     "PageURL": "https://eapickleball.com/gravenhurst/",
     "Province": "ON",
-    "NearbyActive": "61,4,21,555",
+    "NearbyActive": "61,4,153,21",
     "facebook_link": "https://www.facebook.com/groups/268911052820159/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28944"
   },
@@ -1343,7 +1343,7 @@
     "lat": 44.750147,
     "lng": -79.885712,
     "City": "Midland",
-    "Active": 0,
+    "Active": 1,
     "CityID": 153,
     "PageURL": "https://eapickleball.com/midland/",
     "Province": "ON",
@@ -1568,7 +1568,7 @@
     "CityID": 156,
     "PageURL": "https://eapickleball.com/north-bay/",
     "Province": "ON",
-    "NearbyActive": "61,145,231,229",
+    "NearbyActive": "61,145,231,153",
     "facebook_link": "https://www.facebook.com/groups/495719480197706/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28885"
   },
@@ -1672,7 +1672,7 @@
     "CityID": 4,
     "PageURL": "https://eapickleball.com/oro-medonte/",
     "Province": "ON",
-    "NearbyActive": "10,21,145,555",
+    "NearbyActive": "10,153,21,145",
     "facebook_link": "https://www.facebook.com/groups/640399501577372/?ref=share&mibextid=wwXIfr&rdid=jiVoiO13glz1BCUE&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fg%2F1AHXtjcrj6%2F%3Fmibextid%3DwwXIfr",
     "newsletter_shortcode": "29277"
   },
@@ -1711,7 +1711,7 @@
     "CityID": 161,
     "PageURL": "https://eapickleball.com/owensound/",
     "Province": "ON",
-    "NearbyActive": "557,21,37,181",
+    "NearbyActive": "557,21,153,37",
     "facebook_link": "https://www.facebook.com/groups/6320056524763923/?ref=share",
     "newsletter_shortcode": "29283"
   },
@@ -1750,7 +1750,7 @@
     "CityID": 163,
     "PageURL": "https://eapickleball.com/parry-sound/",
     "Province": "ON",
-    "NearbyActive": "61,145,21,557",
+    "NearbyActive": "61,153,145,21",
     "facebook_link": "https://www.facebook.com/groups/717191067505088/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28894"
   },
@@ -1867,7 +1867,7 @@
     "CityID": 167,
     "PageURL": "https://eapickleball.com/port-elgin/",
     "Province": "ON",
-    "NearbyActive": "161,557,21,37",
+    "NearbyActive": "161,557,21,153",
     "facebook_link": "https://www.facebook.com/groups/921248999213775/?ref=share",
     "newsletter_shortcode": "29308"
   },
@@ -1932,7 +1932,7 @@
     "CityID": 168,
     "PageURL": "https://eapickleball.com/powassan/",
     "Province": "ON",
-    "NearbyActive": "61,145,231,229",
+    "NearbyActive": "61,145,231,153",
     "facebook_link": "N/A",
     "newsletter_shortcode": "N/A"
   },
@@ -2205,7 +2205,7 @@
     "CityID": 28,
     "PageURL": "https://eapickleball.com/severn/",
     "Province": "ON",
-    "NearbyActive": "145,61,4,555",
+    "NearbyActive": "145,61,4,153",
     "facebook_link": "https://www.facebook.com/groups/334765084602586/?ref=share&mibextid=K35XfP&rdid=tLYBhWCupgVH9edR&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fg%2F6NvDaZmxKhNF7vUK%2F%3Fmibextid%3DK35XfP#",
     "newsletter_shortcode": "29372"
   },
@@ -2270,7 +2270,7 @@
     "CityID": 172,
     "PageURL": "https://eapickleball.com/south-river/",
     "Province": "ON",
-    "NearbyActive": "61,145,231,4",
+    "NearbyActive": "61,145,231,153",
     "facebook_link": "N/A",
     "newsletter_shortcode": "N/A"
   },
@@ -2452,7 +2452,7 @@
     "CityID": 42,
     "PageURL": "https://eapickleball.com/stayner/",
     "Province": "ON",
-    "NearbyActive": "21,557,37,4",
+    "NearbyActive": "21,557,37,153",
     "facebook_link": "N/A",
     "newsletter_shortcode": "N/A"
   },
@@ -2543,7 +2543,7 @@
     "CityID": 177,
     "PageURL": "https://eapickleball.com/sudbury/",
     "Province": "ON",
-    "NearbyActive": "61,161,145,557",
+    "NearbyActive": "61,153,161,145",
     "facebook_link": "https://www.facebook.com/groups/2305247129912772/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "N/A"
   },
@@ -2881,7 +2881,7 @@
     "CityID": 21,
     "PageURL": "https://eapickleball.com/wasaga-beach/",
     "Province": "ON",
-    "NearbyActive": "557,4,37,10",
+    "NearbyActive": "557,153,4,37",
     "facebook_link": "https://www.facebook.com/groups/1991301251271076/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "29402"
   },
