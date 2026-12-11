@@ -1,33 +1,15 @@
 {
-  "ran_at": "2026-12-11T00:24:53.016Z",
-  "finished_at": "2026-12-11T00:32:28.483Z",
+  "ran_at": "2026-12-11T08:10:40.957Z",
+  "finished_at": "2026-12-11T08:13:08.360Z",
   "feed_rows": 308,
   "pages_checked": 73,
-  "cards_expected": 263,
+  "cards_expected": 260,
   "cards_seen": 261,
-  "high": 5,
-  "medium": 4,
-  "retried_pages": 3,
+  "high": 0,
+  "medium": 1,
+  "retried_pages": 0,
   "cleared_by_retry": 0,
   "problems": [
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-468",
-      "title": "Cambridge - LEVEL 1: Beginners Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/cambridge"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-411",
-      "title": "Oro-Medonte - LEVEL 2: Experienced Beginner Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/oro-medonte"
-    },
     {
       "severity": "medium",
       "program": null,
@@ -36,60 +18,6 @@
       "expected": "not in the feed for this page",
       "shown": "shown",
       "page": "elevationathletics.ca/richmond-hill"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-554",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "price",
-      "expected": "$117.00",
-      "shown": "$104",
-      "page": "eapickleball.com/wasaga-beach"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-554",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "full",
-      "expected": "Full / Join Waitlist",
-      "shown": "Register",
-      "page": "eapickleball.com/wasaga-beach"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-554",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "start date",
-      "expected": "Oct 8",
-      "shown": "Dec 17",
-      "page": "eapickleball.com/wasaga-beach"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-554",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "end date",
-      "expected": "Dec 10",
-      "shown": "Feb 18",
-      "page": "eapickleball.com/wasaga-beach"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-554",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "sessions",
-      "expected": "9",
-      "shown": "8",
-      "page": "eapickleball.com/wasaga-beach"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-690",
-      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/wasaga-beach"
     }
   ],
   "pages": [
@@ -200,10 +128,10 @@
     },
     {
       "page": "eapickleball.com/cambridge",
-      "expected": 7,
+      "expected": 6,
       "cards": 6,
-      "problems": 1,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/carleton-place",
@@ -417,10 +345,10 @@
     },
     {
       "page": "eapickleball.com/oro-medonte",
-      "expected": 2,
+      "expected": 1,
       "cards": 1,
-      "problems": 1,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/oshawa",
@@ -585,10 +513,10 @@
     },
     {
       "page": "eapickleball.com/wasaga-beach",
-      "expected": 3,
+      "expected": 2,
       "cards": 2,
-      "problems": 6,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/whitby",
