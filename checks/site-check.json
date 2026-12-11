@@ -1,23 +1,32 @@
 {
-  "ran_at": "2026-12-10T08:11:04.467Z",
-  "finished_at": "2026-12-10T08:17:54.826Z",
-  "feed_rows": 292,
-  "pages_checked": 70,
-  "cards_expected": 241,
-  "cards_seen": 241,
-  "high": 1,
-  "medium": 1,
-  "retried_pages": 6,
-  "cleared_by_retry": 5,
+  "ran_at": "2026-12-11T00:24:53.016Z",
+  "finished_at": "2026-12-11T00:32:28.483Z",
+  "feed_rows": 308,
+  "pages_checked": 73,
+  "cards_expected": 263,
+  "cards_seen": 261,
+  "high": 5,
+  "medium": 4,
+  "retried_pages": 3,
+  "cleared_by_retry": 0,
   "problems": [
     {
       "severity": "high",
-      "page": "eapickleball.com/grimsby",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+      "program": "EA-PROGRAM-468",
+      "title": "Cambridge - LEVEL 1: Beginners Pickleball League",
+      "field": "card",
+      "expected": "shown on this page",
+      "shown": "missing",
+      "page": "eapickleball.com/cambridge"
+    },
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-411",
+      "title": "Oro-Medonte - LEVEL 2: Experienced Beginner Pickleball League",
+      "field": "card",
+      "expected": "shown on this page",
+      "shown": "missing",
+      "page": "eapickleball.com/oro-medonte"
     },
     {
       "severity": "medium",
@@ -27,6 +36,60 @@
       "expected": "not in the feed for this page",
       "shown": "shown",
       "page": "elevationathletics.ca/richmond-hill"
+    },
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-554",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "price",
+      "expected": "$117.00",
+      "shown": "$104",
+      "page": "eapickleball.com/wasaga-beach"
+    },
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-554",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "full",
+      "expected": "Full / Join Waitlist",
+      "shown": "Register",
+      "page": "eapickleball.com/wasaga-beach"
+    },
+    {
+      "severity": "medium",
+      "program": "EA-PROGRAM-554",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "start date",
+      "expected": "Oct 8",
+      "shown": "Dec 17",
+      "page": "eapickleball.com/wasaga-beach"
+    },
+    {
+      "severity": "medium",
+      "program": "EA-PROGRAM-554",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "end date",
+      "expected": "Dec 10",
+      "shown": "Feb 18",
+      "page": "eapickleball.com/wasaga-beach"
+    },
+    {
+      "severity": "medium",
+      "program": "EA-PROGRAM-554",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "sessions",
+      "expected": "9",
+      "shown": "8",
+      "page": "eapickleball.com/wasaga-beach"
+    },
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-690",
+      "title": "Wasaga Beach - LEVEL 1/2: Beginner and Experienced Beginner Pickleball League",
+      "field": "card",
+      "expected": "shown on this page",
+      "shown": "missing",
+      "page": "eapickleball.com/wasaga-beach"
     }
   ],
   "pages": [
@@ -63,12 +126,12 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/aurora",
-      "expected": 6,
-      "cards": 6,
+      "expected": 12,
+      "cards": 12,
       "problems": 0,
       "attempts": 1
     },
@@ -84,7 +147,7 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bolton",
@@ -97,6 +160,13 @@
       "page": "eapickleball.com/bowmanville",
       "expected": 2,
       "cards": 2,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/bracebridge",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
@@ -131,9 +201,9 @@
     {
       "page": "eapickleball.com/cambridge",
       "expected": 7,
-      "cards": 7,
-      "problems": 0,
-      "attempts": 1
+      "cards": 6,
+      "problems": 1,
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/carleton-place",
@@ -186,8 +256,8 @@
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
-      "expected": 2,
-      "cards": 2,
+      "expected": 7,
+      "cards": 7,
       "problems": 0,
       "attempts": 1
     },
@@ -206,6 +276,13 @@
       "attempts": 1
     },
     {
+      "page": "eapickleball.com/estevan",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/fonthill",
       "expected": 1,
       "cards": 1,
@@ -217,28 +294,28 @@
       "expected": 5,
       "cards": 5,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 7,
       "cards": 7,
       "problems": 0,
-      "attempts": 3
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/guelph",
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/haliburton",
@@ -304,6 +381,13 @@
       "attempts": 1
     },
     {
+      "page": "eapickleball.com/moose-jaw",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/nanaimo",
       "expected": 3,
       "cards": 3,
@@ -319,8 +403,8 @@
     },
     {
       "page": "eapickleball.com/newmarket",
-      "expected": 5,
-      "cards": 5,
+      "expected": 13,
+      "cards": 13,
       "problems": 0,
       "attempts": 1
     },
@@ -334,9 +418,9 @@
     {
       "page": "eapickleball.com/oro-medonte",
       "expected": 2,
-      "cards": 2,
-      "problems": 0,
-      "attempts": 1
+      "cards": 1,
+      "problems": 1,
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/oshawa",
@@ -502,9 +586,9 @@
     {
       "page": "eapickleball.com/wasaga-beach",
       "expected": 3,
-      "cards": 3,
-      "problems": 0,
-      "attempts": 1
+      "cards": 2,
+      "problems": 6,
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/whitby",
