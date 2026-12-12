@@ -1,77 +1,41 @@
 {
-  "ran_at": "2026-12-12T00:40:05.990Z",
-  "finished_at": "2026-12-12T00:49:59.212Z",
+  "ran_at": "2026-12-12T08:11:02.196Z",
+  "finished_at": "2026-12-12T08:21:00.944Z",
   "feed_rows": 320,
   "pages_checked": 77,
-  "cards_expected": 272,
-  "cards_seen": 261,
-  "high": 5,
-  "medium": 3,
-  "retried_pages": 5,
-  "cleared_by_retry": 1,
+  "cards_expected": 268,
+  "cards_seen": 254,
+  "high": 3,
+  "medium": 1,
+  "retried_pages": 8,
+  "cleared_by_retry": 6,
   "problems": [
     {
       "severity": "high",
-      "program": "EA-PROGRAM-482",
-      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
-      "field": "register link",
-      "expected": "https://anc.ca.apm.activecommunities.com/georgina/activity/search/detail/84044?onlineSiteId=0&from_original_cui=true",
-      "shown": "https://anc.ca.apm.activecommunities.com/georgina/activity/search/detail/84046?onlineSiteId=0&from_original_cui=true",
-      "page": "eabadminton.com/georgina"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-482",
-      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
-      "field": "start date",
-      "expected": "Nov 6",
-      "shown": "Jan 8",
-      "page": "eabadminton.com/georgina"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-482",
-      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
-      "field": "end date",
-      "expected": "Dec 11",
-      "shown": "Feb 12",
-      "page": "eabadminton.com/georgina"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-741",
-      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eabadminton.com/georgina"
-    },
-    {
-      "severity": "high",
-      "page": "elevationathletics.ca/georgina",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
-    {
-      "severity": "high",
-      "page": "eapickleball.com/port-colborne",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
-    {
-      "severity": "high",
-      "page": "eapickleball.com/port-perry",
+      "page": "eabadminton.com/newmarket-and-aurora",
       "program": null,
       "title": null,
       "field": "page",
       "expected": "loads",
       "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "severity": "high",
+      "page": "elevationathletics.ca/barrie",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
+    {
+      "severity": "high",
+      "page": "eabadminton.com/richmond-hill",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
     },
     {
       "severity": "medium",
@@ -115,9 +79,9 @@
     {
       "page": "eabadminton.com/newmarket-and-aurora",
       "expected": 9,
-      "cards": 9,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/aurora",
@@ -136,16 +100,16 @@
     {
       "page": "elevationathletics.ca/barrie",
       "expected": 3,
-      "cards": 3,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bowmanville",
@@ -264,7 +228,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/estevan",
@@ -282,17 +246,17 @@
     },
     {
       "page": "eabadminton.com/georgina",
-      "expected": 5,
+      "expected": 4,
       "cards": 4,
-      "problems": 4,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/georgina",
-      "expected": 7,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
-      "attempts": 3
+      "expected": 5,
+      "cards": 5,
+      "problems": 0,
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/grimsby",
@@ -320,7 +284,7 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/soccer/innisfil",
@@ -464,17 +428,17 @@
     },
     {
       "page": "eapickleball.com/port-colborne",
-      "expected": 2,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
-      "attempts": 3
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/port-perry",
       "expected": 2,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 2,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/prince-george",
@@ -493,8 +457,8 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 3,
-      "problems": 0,
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
       "attempts": 1
     },
     {
