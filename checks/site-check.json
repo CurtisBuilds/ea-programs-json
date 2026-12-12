@@ -1,15 +1,78 @@
 {
-  "ran_at": "2026-12-11T08:10:40.957Z",
-  "finished_at": "2026-12-11T08:13:08.360Z",
-  "feed_rows": 308,
-  "pages_checked": 73,
-  "cards_expected": 260,
+  "ran_at": "2026-12-12T00:40:05.990Z",
+  "finished_at": "2026-12-12T00:49:59.212Z",
+  "feed_rows": 320,
+  "pages_checked": 77,
+  "cards_expected": 272,
   "cards_seen": 261,
-  "high": 0,
-  "medium": 1,
-  "retried_pages": 0,
-  "cleared_by_retry": 0,
+  "high": 5,
+  "medium": 3,
+  "retried_pages": 5,
+  "cleared_by_retry": 1,
   "problems": [
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-482",
+      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
+      "field": "register link",
+      "expected": "https://anc.ca.apm.activecommunities.com/georgina/activity/search/detail/84044?onlineSiteId=0&from_original_cui=true",
+      "shown": "https://anc.ca.apm.activecommunities.com/georgina/activity/search/detail/84046?onlineSiteId=0&from_original_cui=true",
+      "page": "eabadminton.com/georgina"
+    },
+    {
+      "severity": "medium",
+      "program": "EA-PROGRAM-482",
+      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
+      "field": "start date",
+      "expected": "Nov 6",
+      "shown": "Jan 8",
+      "page": "eabadminton.com/georgina"
+    },
+    {
+      "severity": "medium",
+      "program": "EA-PROGRAM-482",
+      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
+      "field": "end date",
+      "expected": "Dec 11",
+      "shown": "Feb 12",
+      "page": "eabadminton.com/georgina"
+    },
+    {
+      "severity": "high",
+      "program": "EA-PROGRAM-741",
+      "title": "Georgina - Jr Badminton (9 - 17 yrs)",
+      "field": "card",
+      "expected": "shown on this page",
+      "shown": "missing",
+      "page": "eabadminton.com/georgina"
+    },
+    {
+      "severity": "high",
+      "page": "elevationathletics.ca/georgina",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/port-colborne",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/port-perry",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
     {
       "severity": "medium",
       "program": null,
@@ -220,23 +283,23 @@
     {
       "page": "eabadminton.com/georgina",
       "expected": 5,
-      "cards": 5,
-      "problems": 0,
-      "attempts": 1
+      "cards": 4,
+      "problems": 4,
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 7,
-      "cards": 7,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/guelph",
@@ -295,6 +358,13 @@
       "attempts": 1
     },
     {
+      "page": "eapickleball.com/king-city",
+      "expected": 5,
+      "cards": 5,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/lakefield",
       "expected": 8,
       "cards": 8,
@@ -303,6 +373,13 @@
     },
     {
       "page": "eapickleball.com/leduc",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/midland",
       "expected": 1,
       "cards": 1,
       "problems": 0,
@@ -324,8 +401,8 @@
     },
     {
       "page": "elevationathletics.ca/newmarket",
-      "expected": 18,
-      "cards": 18,
+      "expected": 20,
+      "cards": 20,
       "problems": 0,
       "attempts": 1
     },
@@ -344,9 +421,16 @@
       "attempts": 1
     },
     {
+      "page": "elevationathletics.ca/oro-medonte",
+      "expected": 3,
+      "cards": 3,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/oro-medonte",
-      "expected": 1,
-      "cards": 1,
+      "expected": 2,
+      "cards": 2,
       "problems": 0,
       "attempts": 1
     },
@@ -381,16 +465,16 @@
     {
       "page": "eapickleball.com/port-colborne",
       "expected": 2,
-      "cards": 2,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/port-perry",
       "expected": 2,
-      "cards": 2,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/prince-george",
@@ -471,8 +555,8 @@
     },
     {
       "page": "eapickleball.com/terrace",
-      "expected": 6,
-      "cards": 6,
+      "expected": 4,
+      "cards": 4,
       "problems": 0,
       "attempts": 1
     },
@@ -499,6 +583,13 @@
     },
     {
       "page": "eapickleball.com/uxbridge",
+      "expected": 2,
+      "cards": 2,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/vernon",
       "expected": 2,
       "cards": 2,
       "problems": 0,
