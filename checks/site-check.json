@@ -1,42 +1,15 @@
 {
-  "ran_at": "2026-12-12T08:11:02.196Z",
-  "finished_at": "2026-12-12T08:21:00.944Z",
-  "feed_rows": 320,
-  "pages_checked": 77,
-  "cards_expected": 268,
-  "cards_seen": 254,
-  "high": 3,
+  "ran_at": "2026-12-12T23:14:01.927Z",
+  "finished_at": "2026-12-12T23:16:46.136Z",
+  "feed_rows": 325,
+  "pages_checked": 79,
+  "cards_expected": 273,
+  "cards_seen": 274,
+  "high": 0,
   "medium": 1,
-  "retried_pages": 8,
-  "cleared_by_retry": 6,
+  "retried_pages": 0,
+  "cleared_by_retry": 0,
   "problems": [
-    {
-      "severity": "high",
-      "page": "eabadminton.com/newmarket-and-aurora",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
-    {
-      "severity": "high",
-      "page": "elevationathletics.ca/barrie",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
-    {
-      "severity": "high",
-      "page": "eabadminton.com/richmond-hill",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
     {
       "severity": "medium",
       "program": null,
@@ -79,9 +52,9 @@
     {
       "page": "eabadminton.com/newmarket-and-aurora",
       "expected": 9,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 9,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/aurora",
@@ -100,16 +73,16 @@
     {
       "page": "elevationathletics.ca/barrie",
       "expected": 3,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
-      "attempts": 3
+      "cards": 3,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bowmanville",
@@ -210,6 +183,13 @@
       "attempts": 1
     },
     {
+      "page": "elevationathletics.ca/volleyball/east-gwillimbury",
+      "expected": 2,
+      "cards": 2,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/east-gwillimbury",
       "expected": 7,
       "cards": 7,
@@ -228,7 +208,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/estevan",
@@ -249,21 +229,21 @@
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 5,
       "cards": 5,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 3
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/guelph",
@@ -284,7 +264,7 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/soccer/innisfil",
@@ -365,8 +345,8 @@
     },
     {
       "page": "elevationathletics.ca/newmarket",
-      "expected": 20,
-      "cards": 20,
+      "expected": 22,
+      "cards": 22,
       "problems": 0,
       "attempts": 1
     },
@@ -457,8 +437,8 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "cards": 3,
+      "problems": 0,
       "attempts": 1
     },
     {
@@ -561,6 +541,13 @@
     },
     {
       "page": "eapickleball.com/victoria",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "elevationathletics.ca/volleyball/wasaga-beach",
       "expected": 1,
       "cards": 1,
       "problems": 0,
