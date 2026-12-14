@@ -1,14 +1,14 @@
 {
-  "ran_at": "2026-12-13T22:58:18.850Z",
-  "finished_at": "2026-12-13T23:02:25.814Z",
+  "ran_at": "2026-12-14T08:10:39.112Z",
+  "finished_at": "2026-12-14T08:13:21.368Z",
   "feed_rows": 325,
   "pages_checked": 79,
   "cards_expected": 273,
   "cards_seen": 274,
   "high": 0,
   "medium": 1,
-  "retried_pages": 1,
-  "cleared_by_retry": 1,
+  "retried_pages": 0,
+  "cleared_by_retry": 0,
   "problems": [
     {
       "severity": "medium",
@@ -26,7 +26,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 3
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/alliston",
