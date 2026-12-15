@@ -1,123 +1,15 @@
 {
-  "ran_at": "2026-12-15T03:53:05.233Z",
-  "finished_at": "2026-12-15T04:03:28.920Z",
+  "ran_at": "2026-12-15T08:10:40.834Z",
+  "finished_at": "2026-12-15T08:13:32.652Z",
   "feed_rows": 337,
   "pages_checked": 82,
-  "cards_expected": 286,
-  "cards_seen": 258,
-  "high": 10,
-  "medium": 3,
-  "retried_pages": 8,
-  "cleared_by_retry": 5,
+  "cards_expected": 279,
+  "cards_seen": 280,
+  "high": 0,
+  "medium": 1,
+  "retried_pages": 0,
+  "cleared_by_retry": 0,
   "problems": [
-    {
-      "severity": "high",
-      "page": "eapickleball.com/east-gwillimbury",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
-    {
-      "severity": "high",
-      "page": "elevationathletics.ca/georgina",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
-    {
-      "severity": "high",
-      "page": "elevationathletics.ca/innisfil",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-577",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 12 - 14",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-575",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 6 - 8",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-576",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 9 - 11",
-      "field": "register link",
-      "expected": "https://elevationathletics.ca/register/?program=EA-PROGRAM-576",
-      "shown": "https://elevationathletics.ca/register/?program=EA-PROGRAM-722",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-576",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 9 - 11",
-      "field": "start date",
-      "expected": "Nov 2",
-      "shown": "Jan 4",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-576",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 9 - 11",
-      "field": "end date",
-      "expected": "Dec 14",
-      "shown": "Feb 22",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-722",
-      "title": "Newmarket - Jr Basketball Training Monday Ages 9 - 11",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/newmarket"
-    },
-    {
-      "severity": "high",
-      "program": null,
-      "title": "North Vancouver - LEVEL 3: Intermediate Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/north-vancouver"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-392",
-      "title": "Oro-Medonte - LEVEL 1: Beginner Pickleball League",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/oro-medonte"
-    },
-    {
-      "severity": "high",
-      "page": "eabadminton.com/richmond-hill",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "the real page",
-      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
-    },
     {
       "severity": "medium",
       "program": null,
@@ -134,7 +26,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/alliston",
@@ -162,7 +54,7 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/aurora",
@@ -299,10 +191,10 @@
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
-      "expected": 7,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
-      "attempts": 3
+      "expected": 5,
+      "cards": 5,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/erin",
@@ -316,14 +208,14 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/estevan",
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/fonthill",
@@ -337,14 +229,14 @@
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 5,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 5,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/grimsby",
@@ -370,9 +262,9 @@
     {
       "page": "elevationathletics.ca/innisfil",
       "expected": 9,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 9,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/soccer/innisfil",
@@ -453,9 +345,9 @@
     },
     {
       "page": "elevationathletics.ca/newmarket",
-      "expected": 22,
+      "expected": 19,
       "cards": 19,
-      "problems": 6,
+      "problems": 0,
       "attempts": 1
     },
     {
@@ -474,9 +366,9 @@
     },
     {
       "page": "eapickleball.com/north-vancouver",
-      "expected": 4,
+      "expected": 3,
       "cards": 3,
-      "problems": 1,
+      "problems": 0,
       "attempts": 1
     },
     {
@@ -488,9 +380,9 @@
     },
     {
       "page": "eapickleball.com/oro-medonte",
-      "expected": 6,
+      "expected": 5,
       "cards": 5,
-      "problems": 1,
+      "problems": 0,
       "attempts": 1
     },
     {
@@ -566,8 +458,8 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 0,
-      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "cards": 3,
+      "problems": 0,
       "attempts": 1
     },
     {
