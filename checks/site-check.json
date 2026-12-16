@@ -1,42 +1,15 @@
 {
-  "ran_at": "2026-12-16T08:11:15.220Z",
-  "finished_at": "2026-12-16T08:17:53.975Z",
-  "feed_rows": 340,
+  "ran_at": "2026-12-16T18:08:44.032Z",
+  "finished_at": "2026-12-16T18:11:25.213Z",
+  "feed_rows": 339,
   "pages_checked": 82,
-  "cards_expected": 276,
-  "cards_seen": 269,
-  "high": 3,
+  "cards_expected": 275,
+  "cards_seen": 276,
+  "high": 0,
   "medium": 1,
-  "retried_pages": 8,
-  "cleared_by_retry": 7,
+  "retried_pages": 0,
+  "cleared_by_retry": 0,
   "problems": [
-    {
-      "severity": "high",
-      "page": "eabadminton.com/georgina",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
-    {
-      "severity": "high",
-      "page": "eapickleball.com/grimsby",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
-    {
-      "severity": "high",
-      "page": "eabadminton.com/richmond-hill",
-      "program": null,
-      "title": null,
-      "field": "page",
-      "expected": "loads",
-      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
-    },
     {
       "severity": "medium",
       "program": null,
@@ -53,7 +26,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/alliston",
@@ -81,14 +54,14 @@
       "expected": 8,
       "cards": 8,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/aurora",
       "expected": 12,
       "cards": 12,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bancroft",
@@ -102,14 +75,14 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/bowmanville",
@@ -190,8 +163,8 @@
     },
     {
       "page": "eapickleball.com/coquitlam",
-      "expected": 4,
-      "cards": 4,
+      "expected": 3,
+      "cards": 3,
       "problems": 0,
       "attempts": 1
     },
@@ -214,7 +187,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
@@ -254,22 +227,22 @@
     {
       "page": "eabadminton.com/georgina",
       "expected": 4,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "cards": 4,
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 5,
       "cards": 5,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "cards": 1,
+      "problems": 0,
       "attempts": 1
     },
     {
@@ -485,8 +458,8 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "cards": 3,
+      "problems": 0,
       "attempts": 1
     },
     {
