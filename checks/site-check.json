@@ -1,117 +1,18 @@
 {
-  "ran_at": "2026-12-16T03:00:58.331Z",
-  "finished_at": "2026-12-16T03:10:48.599Z",
+  "ran_at": "2026-12-16T08:11:15.220Z",
+  "finished_at": "2026-12-16T08:17:53.975Z",
   "feed_rows": 340,
   "pages_checked": 82,
-  "cards_expected": 281,
-  "cards_seen": 261,
-  "high": 7,
-  "medium": 6,
+  "cards_expected": 276,
+  "cards_seen": 269,
+  "high": 3,
+  "medium": 1,
   "retried_pages": 8,
-  "cleared_by_retry": 5,
+  "cleared_by_retry": 7,
   "problems": [
     {
       "severity": "high",
-      "program": "EA-PROGRAM-537",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "price",
-      "expected": "$325.00",
-      "shown": "$300",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-537",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "register link",
-      "expected": "https://elevationathletics.ca/register/?program=EA-PROGRAM-537",
-      "shown": "https://elevationathletics.ca/register/?program=EA-PROGRAM-538",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-537",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "start date",
-      "expected": "Sep 22",
-      "shown": "Jan 5",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-537",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "end date",
-      "expected": "Dec 15",
-      "shown": "Mar 30",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-537",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "sessions",
-      "expected": "13",
-      "shown": "12",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-538",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "price",
-      "expected": "$300.00",
-      "shown": "$250",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-538",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "register link",
-      "expected": "https://elevationathletics.ca/register/?program=EA-PROGRAM-538",
-      "shown": "https://elevationathletics.ca/register/?program=EA-PROGRAM-539",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-538",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "start date",
-      "expected": "Jan 5",
-      "shown": "Apr 6",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-538",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "end date",
-      "expected": "Mar 30",
-      "shown": "Jun 8",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "medium",
-      "program": "EA-PROGRAM-538",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "sessions",
-      "expected": "12",
-      "shown": "10",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-539",
-      "title": "Aurora - Intermediate/Advanced Badminton (8+ yrs)",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eabadminton.com/newmarket-and-aurora"
-    },
-    {
-      "severity": "high",
-      "page": "elevationathletics.ca/richmond-hill",
+      "page": "eabadminton.com/georgina",
       "program": null,
       "title": null,
       "field": "page",
@@ -120,12 +21,30 @@
     },
     {
       "severity": "high",
+      "page": "eapickleball.com/grimsby",
       "program": null,
-      "title": "Terrace - LEVEL 1: Beginner Pickleball League",
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "severity": "high",
+      "page": "eabadminton.com/richmond-hill",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "severity": "medium",
+      "program": null,
+      "title": "Richmond Hill - Jr Basketball (11 - 13 yrs)",
       "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "eapickleball.com/terrace"
+      "expected": "not in the feed for this page",
+      "shown": "shown",
+      "page": "elevationathletics.ca/richmond-hill"
     }
   ],
   "pages": [
@@ -134,7 +53,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/alliston",
@@ -159,10 +78,10 @@
     },
     {
       "page": "eabadminton.com/newmarket-and-aurora",
-      "expected": 9,
+      "expected": 8,
       "cards": 8,
-      "problems": 11,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/aurora",
@@ -183,14 +102,14 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 3
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bowmanville",
@@ -295,7 +214,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
@@ -335,22 +254,22 @@
     {
       "page": "eabadminton.com/georgina",
       "expected": 4,
-      "cards": 4,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 5,
       "cards": 5,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
-      "cards": 1,
-      "problems": 0,
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
       "attempts": 1
     },
     {
@@ -566,23 +485,23 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 3,
-      "problems": 0,
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
       "attempts": 1
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
-      "expected": 18,
-      "cards": 0,
-      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
-      "attempts": 3
+      "expected": 15,
+      "cards": 16,
+      "problems": 1,
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/richmond-hill",
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/ridgeway",
@@ -628,24 +547,24 @@
     },
     {
       "page": "eapickleball.com/terrace",
-      "expected": 4,
+      "expected": 3,
       "cards": 3,
-      "problems": 1,
-      "attempts": 3
+      "problems": 0,
+      "attempts": 1
     },
     {
       "page": "elevationathletics.ca/tiny",
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/tottenham",
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/truro",
