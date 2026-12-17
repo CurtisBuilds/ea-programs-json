@@ -5591,7 +5591,7 @@
     "RegisterLink": "https://registration.teamsnap.com/form/83080",
     "SessionDates": "2026-11-04,2026-11-18,2026-11-25,2026-12-02,2026-12-09,2026-12-16",
     "is_cancelled": false,
-    "updated_price": "18.50",
+    "updated_price": null,
     "pageIdentifyer": "nanaimo",
     "StaticPriceText": null
   },
