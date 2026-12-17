@@ -853,7 +853,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-322",
     "SessionDates": "2026-09-24,2026-10-08,2026-10-22,2026-11-05,2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-17",
     "is_cancelled": false,
-    "updated_price": "15.00",
+    "updated_price": null,
     "pageIdentifyer": "bancroft",
     "StaticPriceText": null
   },
@@ -1348,7 +1348,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-619",
     "SessionDates": "2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14,2027-01-21,2027-01-28,2027-02-04",
     "is_cancelled": false,
-    "updated_price": "102.00",
+    "updated_price": "85.00",
     "pageIdentifyer": "brampton",
     "StaticPriceText": null
   },
@@ -2727,7 +2727,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-592",
     "SessionDates": "2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14",
     "is_cancelled": false,
-    "updated_price": "45.00",
+    "updated_price": "30.00",
     "pageIdentifyer": "cornwall",
     "StaticPriceText": null
   },
@@ -5198,7 +5198,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-586",
     "SessionDates": "2026-11-05,2026-11-12,2026-11-19,2026-11-26,2026-12-03,2026-12-17,2027-01-07,2027-01-14",
     "is_cancelled": false,
-    "updated_price": "39.00",
+    "updated_price": "26.00",
     "pageIdentifyer": "lakefield",
     "StaticPriceText": null
   },
@@ -9933,7 +9933,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-645",
     "SessionDates": "2026-11-26,2026-12-03,2026-12-10,2026-12-17,2027-01-07,2027-01-14,2027-01-21,2027-01-28",
     "is_cancelled": false,
-    "updated_price": "65.00",
+    "updated_price": "52.00",
     "pageIdentifyer": "st-catharines",
     "StaticPriceText": null
   },
@@ -10877,7 +10877,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-690",
     "SessionDates": "2026-12-17,2027-01-07,2027-01-14,2027-01-21,2027-01-28,2027-02-04,2027-02-11,2027-02-18",
     "is_cancelled": false,
-    "updated_price": "104.00",
+    "updated_price": "91.00",
     "pageIdentifyer": "wasaga-beach",
     "StaticPriceText": null
   },
