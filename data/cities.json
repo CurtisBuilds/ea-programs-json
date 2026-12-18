@@ -281,7 +281,7 @@
     "CityID": 22,
     "PageURL": "https://eapickleball.com/brampton/",
     "Province": "ON",
-    "NearbyActive": "6,20,499,7",
+    "NearbyActive": "6,20,30,499",
     "facebook_link": "https://www.facebook.com/groups/1617925192025202/permalink/1766751293809257/?mibextid=W9rl1R",
     "newsletter_shortcode": "28990"
   },
@@ -1386,7 +1386,7 @@
     "CityID": 350,
     "PageURL": "https://eapickleball.com/mississauga",
     "Province": "ON",
-    "NearbyActive": "22,20,6,41",
+    "NearbyActive": "22,30,20,6",
     "facebook_link": "N/A",
     "newsletter_shortcode": "N/A"
   },
@@ -1529,7 +1529,7 @@
     "CityID": 155,
     "PageURL": "https://eapickleball.com/niagara/",
     "Province": "ON",
-    "NearbyActive": "41,22,7,20",
+    "NearbyActive": "30,41,22,7",
     "facebook_link": "https://www.facebook.com/groups/439719328870765/?paipv=0&eav=AfY9UxF_9srE4SUwJ8striu13tMiNQ08EPCv8kI8GfU6jdRTfH2SUPhkyf80E0hVr8I&_rdr",
     "newsletter_shortcode": "29771"
   },
@@ -1603,7 +1603,7 @@
     "lat": 43.7543217,
     "lng": -79.4491057,
     "City": "North York",
-    "Active": 0,
+    "Active": 2,
     "CityID": 30,
     "PageURL": "https://eapickleball.com/north-york/",
     "Province": "ON",
@@ -1633,7 +1633,7 @@
     "CityID": 159,
     "PageURL": "https://eapickleball.com/oakville",
     "Province": "ON",
-    "NearbyActive": "22,146,6,174",
+    "NearbyActive": "22,146,30,6",
     "facebook_link": "https://www.facebook.com/share/g/1CfNEJd8vd/",
     "newsletter_shortcode": "N/A"
   },
@@ -2036,7 +2036,7 @@
     "CityID": 41,
     "PageURL": "https://eapickleball.com/richmond-hill/",
     "Province": "ON",
-    "NearbyActive": "7,2,57,1",
+    "NearbyActive": "7,2,30,57",
     "facebook_link": "https://www.facebook.com/groups/317253352671233",
     "newsletter_shortcode": "27861"
   },
@@ -2660,7 +2660,7 @@
     "CityID": 179,
     "PageURL": "https://eapickleball.com/thornhill/",
     "Province": "ON",
-    "NearbyActive": "41,7,2,57",
+    "NearbyActive": "30,41,7,2",
     "facebook_link": "https://www.facebook.com/groups/1683268675752666/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28903"
   },
@@ -2816,7 +2816,7 @@
     "CityID": 65,
     "PageURL": "http://eapickleball.com/vaughan/",
     "Province": "ON",
-    "NearbyActive": "41,7,20,22",
+    "NearbyActive": "30,41,7,20",
     "facebook_link": "https://www.facebook.com/groups/120051924337462/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28903"
   },
