@@ -160,7 +160,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-694",
     "SessionDates": "2026-12-04,2026-12-11,2026-12-18,2027-01-08,2027-01-15,2027-01-22,2027-02-05,2027-02-12",
     "is_cancelled": false,
-    "updated_price": "78.00",
+    "updated_price": "65.00",
     "pageIdentifyer": "almonte",
     "StaticPriceText": null
   },
@@ -226,7 +226,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-412",
     "SessionDates": "2026-11-06,2026-11-20,2026-12-04,2026-12-18,2027-01-08,2027-01-15,2027-01-22,2027-02-05,2027-02-12",
     "is_cancelled": false,
-    "updated_price": "78.00",
+    "updated_price": "65.00",
     "pageIdentifyer": "arnprior",
     "StaticPriceText": null
   },
@@ -886,7 +886,7 @@
     "RegisterLink": "https://elevationathletics.ca/register/?program=EA-PROGRAM-717",
     "SessionDates": "2026-11-27,2026-12-04,2026-12-11,2026-12-18",
     "is_cancelled": false,
-    "updated_price": "25.00",
+    "updated_price": null,
     "pageIdentifyer": "barrie",
     "StaticPriceText": null
   },
@@ -2107,7 +2107,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-692",
     "SessionDates": "2026-12-04,2026-12-18,2027-01-08,2027-01-15,2027-01-22,2027-02-05,2027-02-12,2027-02-19",
     "is_cancelled": false,
-    "updated_price": "91.00",
+    "updated_price": "78.00",
     "pageIdentifyer": "carleton-place",
     "StaticPriceText": null
   },
@@ -4934,7 +4934,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-696",
     "SessionDates": "2026-12-11,2026-12-18,2027-01-08,2027-01-22,2027-01-29,2027-02-05,2027-02-12,2027-02-19",
     "is_cancelled": false,
-    "updated_price": "105.00",
+    "updated_price": "90.00",
     "pageIdentifyer": "keswick",
     "StaticPriceText": null
   },
@@ -6743,7 +6743,7 @@
     "RegisterLink": "https://elevationathletics.ca/register-adult/?program=EA-PROGRAM-695",
     "SessionDates": "2026-12-04,2026-12-11,2026-12-18,2027-01-08,2027-01-15,2027-01-22,2027-01-29,2027-02-05",
     "is_cancelled": false,
-    "updated_price": "90.00",
+    "updated_price": "75.00",
     "pageIdentifyer": "newmarket",
     "StaticPriceText": null
   },
