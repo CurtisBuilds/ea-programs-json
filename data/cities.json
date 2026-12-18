@@ -1313,6 +1313,19 @@
     "newsletter_shortcode": "N/A"
   },
   {
+    "GPN": "https://www.globalpickleball.network/network/register/5071-elevation-athletics-gta",
+    "lat": 43.8561,
+    "lng": -79.337,
+    "City": "Markham",
+    "Active": 0,
+    "CityID": 560,
+    "PageURL": "https://eapickleball.com/markham/",
+    "Province": "ON",
+    "NearbyActive": "41,30,57,7",
+    "facebook_link": null,
+    "newsletter_shortcode": null
+  },
+  {
     "GPN": "N/A",
     "lat": 50.04303,
     "lng": -110.679016,
