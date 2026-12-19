@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-18T14:06:21.294Z",
-  "finished_at": "2026-12-18T14:09:06.767Z",
-  "feed_rows": 339,
-  "pages_checked": 82,
-  "cards_expected": 260,
-  "cards_seen": 261,
+  "ran_at": "2026-12-19T08:10:34.577Z",
+  "finished_at": "2026-12-19T08:13:39.436Z",
+  "feed_rows": 347,
+  "pages_checked": 88,
+  "cards_expected": 263,
+  "cards_seen": 264,
   "high": 0,
   "medium": 1,
   "retried_pages": 0,
@@ -58,8 +58,8 @@
     },
     {
       "page": "eapickleball.com/aurora",
-      "expected": 8,
-      "cards": 8,
+      "expected": 6,
+      "cards": 6,
       "problems": 0,
       "attempts": 1
     },
@@ -72,8 +72,8 @@
     },
     {
       "page": "elevationathletics.ca/barrie",
-      "expected": 3,
-      "cards": 3,
+      "expected": 2,
+      "cards": 2,
       "problems": 0,
       "attempts": 1
     },
@@ -233,8 +233,8 @@
     },
     {
       "page": "elevationathletics.ca/georgina",
-      "expected": 5,
-      "cards": 5,
+      "expected": 4,
+      "cards": 4,
       "problems": 0,
       "attempts": 1
     },
@@ -323,6 +323,13 @@
       "attempts": 1
     },
     {
+      "page": "eapickleball.com/markham",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "eapickleball.com/midland",
       "expected": 1,
       "cards": 1,
@@ -372,6 +379,27 @@
       "attempts": 1
     },
     {
+      "page": "elevationathletics.ca/north-york",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/north-york",
+      "expected": 2,
+      "cards": 2,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "elevationathletics.ca/volleyball/north-york",
+      "expected": 1,
+      "cards": 1,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
       "page": "elevationathletics.ca/oro-medonte",
       "expected": 3,
       "cards": 3,
@@ -415,8 +443,8 @@
     },
     {
       "page": "elevationathletics.ca/volleyball/peterborough",
-      "expected": 1,
-      "cards": 1,
+      "expected": 2,
+      "cards": 2,
       "problems": 0,
       "attempts": 1
     },
@@ -443,8 +471,8 @@
     },
     {
       "page": "eapickleball.com/prince-george",
-      "expected": 5,
-      "cards": 5,
+      "expected": 4,
+      "cards": 4,
       "problems": 0,
       "attempts": 1
     },
@@ -501,6 +529,13 @@
       "page": "eapickleball.com/st-catharines",
       "expected": 4,
       "cards": 4,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/stonewall-manitoba",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
@@ -578,6 +613,13 @@
       "page": "eapickleball.com/wasaga-beach",
       "expected": 2,
       "cards": 2,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/weyburn",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
