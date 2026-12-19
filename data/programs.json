@@ -6479,7 +6479,7 @@
     "RegisterLink": "https://elevationathletics.ca/register/?program=EA-PROGRAM-582",
     "SessionDates": "2026-11-07,2026-11-14,2026-11-21,2026-12-05,2026-12-12,2026-12-19",
     "is_cancelled": false,
-    "updated_price": "25.00",
+    "updated_price": null,
     "pageIdentifyer": "newmarket",
     "StaticPriceText": null
   },
