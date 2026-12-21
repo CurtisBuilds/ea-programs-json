@@ -1,15 +1,24 @@
 {
-  "ran_at": "2026-12-21T08:11:09.229Z",
-  "finished_at": "2026-12-21T08:14:50.640Z",
-  "feed_rows": 347,
+  "ran_at": "2026-12-21T16:59:02.806Z",
+  "finished_at": "2026-12-21T17:03:33.067Z",
+  "feed_rows": 348,
   "pages_checked": 88,
-  "cards_expected": 259,
-  "cards_seen": 260,
-  "high": 0,
+  "cards_expected": 260,
+  "cards_seen": 255,
+  "high": 1,
   "medium": 1,
-  "retried_pages": 2,
-  "cleared_by_retry": 2,
+  "retried_pages": 1,
+  "cleared_by_retry": 0,
   "problems": [
+    {
+      "severity": "high",
+      "page": "eabadminton.com/newmarket-and-aurora",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
     {
       "severity": "medium",
       "program": null,
@@ -26,7 +35,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 2
+      "attempts": 1
     },
     {
       "page": "eapickleball.com/alliston",
@@ -52,9 +61,9 @@
     {
       "page": "eabadminton.com/newmarket-and-aurora",
       "expected": 6,
-      "cards": 6,
-      "problems": 0,
-      "attempts": 2
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/aurora",
@@ -422,8 +431,8 @@
     },
     {
       "page": "eapickleball.com/oshawa",
-      "expected": 5,
-      "cards": 5,
+      "expected": 6,
+      "cards": 6,
       "problems": 0,
       "attempts": 1
     },
