@@ -515,7 +515,7 @@
     "CityID": 140,
     "PageURL": "https://eapickleball.com/clinton/",
     "Province": "ON",
-    "NearbyActive": "23,31,161,499",
+    "NearbyActive": "175,23,31,161",
     "facebook_link": "https://www.facebook.com/groups/241740038905741/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "35153"
   },
@@ -1269,7 +1269,7 @@
     "CityID": 151,
     "PageURL": "https://eapickleball.com/london/",
     "Province": "ON",
-    "NearbyActive": "23,31,499,146",
+    "NearbyActive": "175,23,31,499",
     "facebook_link": "https://www.facebook.com/groups/717133786915943/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28858"
   },
@@ -2435,7 +2435,7 @@
     "lat": 42.779022,
     "lng": -81.1929882,
     "City": "St. Thomas",
-    "Active": 0,
+    "Active": 1,
     "CityID": 175,
     "PageURL": "https://eapickleball.com/st-thomas/",
     "Province": "ON",
@@ -2543,7 +2543,7 @@
     "CityID": 176,
     "PageURL": "https://eapickleball.com/stratford/",
     "Province": "ON",
-    "NearbyActive": "23,31,499,6",
+    "NearbyActive": "23,31,175,499",
     "facebook_link": "https://www.facebook.com/groups/1419220982414334/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "35160"
   },
@@ -2699,7 +2699,7 @@
     "CityID": 180,
     "PageURL": "https://eapickleball.com/tillsonburg/",
     "Province": "ON",
-    "NearbyActive": "23,31,146,499",
+    "NearbyActive": "175,23,31,146",
     "facebook_link": "https://www.facebook.com/groups/613399205087977/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28849"
   },
@@ -2985,7 +2985,7 @@
     "CityID": 184,
     "PageURL": "https://eapickleball.com/windsor/",
     "Province": "ON",
-    "NearbyActive": "23,31,499,146",
+    "NearbyActive": "175,23,31,499",
     "facebook_link": "https://www.facebook.com/groups/2554130921592344/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28702"
   },
@@ -3063,7 +3063,7 @@
     "CityID": 185,
     "PageURL": "https://eapickleball.com/woodstock/",
     "Province": "ON",
-    "NearbyActive": "23,31,499,146",
+    "NearbyActive": "23,175,31,499",
     "facebook_link": "https://www.facebook.com/groups/1132466265562519/?ref=share&mibextid=NSMWBT",
     "newsletter_shortcode": "28867"
   },
