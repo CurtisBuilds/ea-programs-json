@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-22T15:08:09.037Z",
-  "finished_at": "2026-12-22T15:11:04.090Z",
-  "feed_rows": 349,
-  "pages_checked": 88,
-  "cards_expected": 262,
-  "cards_seen": 263,
+  "ran_at": "2026-12-23T08:10:35.533Z",
+  "finished_at": "2026-12-23T08:13:28.670Z",
+  "feed_rows": 351,
+  "pages_checked": 89,
+  "cards_expected": 264,
+  "cards_seen": 265,
   "high": 0,
   "medium": 1,
   "retried_pages": 0,
@@ -499,8 +499,8 @@
     },
     {
       "page": "eapickleball.com/richmond-hill",
-      "expected": 4,
-      "cards": 4,
+      "expected": 5,
+      "cards": 5,
       "problems": 0,
       "attempts": 1
     },
@@ -529,6 +529,13 @@
       "page": "eapickleball.com/st-catharines",
       "expected": 4,
       "cards": 4,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/st-thomas",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
