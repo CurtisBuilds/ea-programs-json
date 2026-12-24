@@ -1,15 +1,24 @@
 {
-  "ran_at": "2026-12-23T14:59:47.668Z",
-  "finished_at": "2026-12-23T15:02:52.708Z",
+  "ran_at": "2026-12-24T08:11:01.682Z",
+  "finished_at": "2026-12-24T08:20:17.652Z",
   "feed_rows": 351,
   "pages_checked": 89,
   "cards_expected": 264,
-  "cards_seen": 265,
-  "high": 0,
+  "cards_seen": 259,
+  "high": 1,
   "medium": 1,
-  "retried_pages": 0,
-  "cleared_by_retry": 0,
+  "retried_pages": 8,
+  "cleared_by_retry": 7,
   "problems": [
+    {
+      "severity": "high",
+      "page": "eabadminton.com/newmarket-and-aurora",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
     {
       "severity": "medium",
       "program": null,
@@ -26,7 +35,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/alliston",
@@ -52,16 +61,16 @@
     {
       "page": "eabadminton.com/newmarket-and-aurora",
       "expected": 6,
-      "cards": 6,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/aurora",
       "expected": 6,
       "cards": 6,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bancroft",
@@ -229,7 +238,7 @@
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/georgina",
@@ -243,7 +252,7 @@
       "expected": 1,
       "cards": 1,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/guelph",
@@ -264,7 +273,7 @@
       "expected": 9,
       "cards": 9,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/soccer/innisfil",
@@ -488,14 +497,14 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
       "expected": 13,
       "cards": 14,
       "problems": 1,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/richmond-hill",
