@@ -788,7 +788,7 @@
     "CityID": 212,
     "PageURL": "https://eapickleball.com/estevan",
     "Province": "SK",
-    "NearbyActive": "225,221,218,559",
+    "NearbyActive": "225,221,559,98",
     "facebook_link": "https://www.facebook.com/groups/1097661804669897",
     "newsletter_shortcode": "30741"
   },
@@ -996,7 +996,7 @@
     "CityID": 213,
     "PageURL": "https://eapickleball.com/humboldt",
     "Province": "SK",
-    "NearbyActive": "221,218,225,212",
+    "NearbyActive": "221,225,212,75",
     "facebook_link": "https://www.facebook.com/groups/987226936021328",
     "newsletter_shortcode": "30748"
   },
@@ -1126,7 +1126,7 @@
     "CityID": 214,
     "PageURL": "https://eapickleball.com/la-ronge",
     "Province": "SK",
-    "NearbyActive": "221,218,75,225",
+    "NearbyActive": "221,75,225,212",
     "facebook_link": "https://www.facebook.com/groups/1426436554682246",
     "newsletter_shortcode": "30752"
   },
@@ -1217,7 +1217,7 @@
     "CityID": 76,
     "PageURL": "https://eapickleball.com/lethbridge/",
     "Province": "AB",
-    "NearbyActive": "70,75,11,218",
+    "NearbyActive": "70,75,11,14",
     "facebook_link": "https://www.facebook.com/groups/743543468114222",
     "newsletter_shortcode": "32073"
   },
@@ -1256,7 +1256,7 @@
     "CityID": 215,
     "PageURL": "https://eapickleball.com/lloydminster",
     "Province": "SK",
-    "NearbyActive": "75,70,218,221",
+    "NearbyActive": "75,70,221,225",
     "facebook_link": "https://www.facebook.com/groups/1660640051414955",
     "newsletter_shortcode": "30757"
   },
@@ -1334,7 +1334,7 @@
     "CityID": 77,
     "PageURL": "https://eapickleball.com/medicine-hat/",
     "Province": "AB",
-    "NearbyActive": "70,218,75,221",
+    "NearbyActive": "70,75,221,225",
     "facebook_link": "https://www.facebook.com/groups/900108698965751",
     "newsletter_shortcode": "32101"
   },
@@ -1347,7 +1347,7 @@
     "CityID": 217,
     "PageURL": "https://eapickleball.com/melford",
     "Province": "SK",
-    "NearbyActive": "221,218,225,212",
+    "NearbyActive": "221,225,212,559",
     "facebook_link": "https://www.facebook.com/groups/480858781290042",
     "newsletter_shortcode": "30765"
   },
@@ -1447,7 +1447,7 @@
     "lat": 50.3967209,
     "lng": -105.535666,
     "City": "Moose Jaw",
-    "Active": 1,
+    "Active": 0,
     "CityID": 218,
     "PageURL": "https://eapickleball.com/moose-jaw",
     "Province": "SK",
@@ -1568,7 +1568,7 @@
     "CityID": 219,
     "PageURL": "https://eapickleball.com/north-battleford",
     "Province": "SK",
-    "NearbyActive": "218,75,221,70",
+    "NearbyActive": "75,221,70,225",
     "facebook_link": "https://www.facebook.com/groups/994023112371434",
     "newsletter_shortcode": "30773"
   },
@@ -1958,7 +1958,7 @@
     "CityID": 220,
     "PageURL": "https://eapickleball.com/prince-albert",
     "Province": "SK",
-    "NearbyActive": "218,221,225,212",
+    "NearbyActive": "221,225,212,75",
     "facebook_link": "https://www.facebook.com/groups/842085830772558",
     "newsletter_shortcode": "30777"
   },
@@ -2010,7 +2010,7 @@
     "CityID": 221,
     "PageURL": "https://eapickleball.com/regina",
     "Province": "SK",
-    "NearbyActive": "218,225,212,559",
+    "NearbyActive": "225,212,559,98",
     "facebook_link": "https://www.facebook.com/groups/778616731068887",
     "newsletter_shortcode": "30781"
   },
@@ -2179,7 +2179,7 @@
     "CityID": 222,
     "PageURL": "https://eapickleball.com/saskatoon",
     "Province": "SK",
-    "NearbyActive": "218,221,225,212",
+    "NearbyActive": "221,225,212,75",
     "facebook_link": "https://www.facebook.com/groups/3828316017493034",
     "newsletter_shortcode": "30785"
   },
@@ -2621,7 +2621,7 @@
     "CityID": 223,
     "PageURL": "https://eapickleball.com/swift-current",
     "Province": "SK",
-    "NearbyActive": "218,221,225,212",
+    "NearbyActive": "221,225,212,70",
     "facebook_link": "https://www.facebook.com/groups/3666933746899289",
     "newsletter_shortcode": "30789"
   },
@@ -2673,7 +2673,7 @@
     "CityID": 96,
     "PageURL": "https://eapickleball.com/thompson/",
     "Province": "MB",
-    "NearbyActive": "559,98,221,218",
+    "NearbyActive": "559,98,221,225",
     "facebook_link": "https://www.facebook.com/groups/469083689418143",
     "newsletter_shortcode": "31313"
   },
@@ -2894,7 +2894,7 @@
     "CityID": 224,
     "PageURL": "https://eapickleball.com/martensville-warman/",
     "Province": "SK",
-    "NearbyActive": "218,221,225,212",
+    "NearbyActive": "221,225,212,75",
     "facebook_link": "https://www.facebook.com/groups/482645591087390",
     "newsletter_shortcode": "30793"
   },
@@ -2959,7 +2959,7 @@
     "CityID": 225,
     "PageURL": "https://eapickleball.com/weyburn",
     "Province": "SK",
-    "NearbyActive": "212,221,218,559",
+    "NearbyActive": "212,221,559,98",
     "facebook_link": "https://www.facebook.com/groups/1448602302696021",
     "newsletter_shortcode": "30797"
   },
@@ -3050,7 +3050,7 @@
     "CityID": 83,
     "PageURL": "https://eapickleball.com/wood-buffalo/",
     "Province": "AB",
-    "NearbyActive": "75,70,19,218",
+    "NearbyActive": "75,70,19,221",
     "facebook_link": "https://www.facebook.com/groups/1050535413753973",
     "newsletter_shortcode": "32088"
   },
@@ -3076,7 +3076,7 @@
     "CityID": 226,
     "PageURL": "https://eapickleball.com/yorkton",
     "Province": "SK",
-    "NearbyActive": "221,225,212,218",
+    "NearbyActive": "221,225,212,559",
     "facebook_link": "https://www.facebook.com/groups/648869650790964",
     "newsletter_shortcode": "30801"
   }
