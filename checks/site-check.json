@@ -1,15 +1,42 @@
 {
-  "ran_at": "2026-12-24T14:57:37.275Z",
-  "finished_at": "2026-12-24T15:00:37.623Z",
-  "feed_rows": 351,
-  "pages_checked": 89,
-  "cards_expected": 264,
-  "cards_seen": 265,
-  "high": 0,
+  "ran_at": "2026-12-25T08:11:00.925Z",
+  "finished_at": "2026-12-25T08:22:07.263Z",
+  "feed_rows": 350,
+  "pages_checked": 88,
+  "cards_expected": 263,
+  "cards_seen": 247,
+  "high": 6,
   "medium": 1,
-  "retried_pages": 0,
-  "cleared_by_retry": 0,
+  "retried_pages": 8,
+  "cleared_by_retry": 5,
   "problems": [
+    {
+      "severity": "high",
+      "page": "eabadminton.com/georgina",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/grimsby",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "severity": "high",
+      "page": "eabadminton.com/richmond-hill",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
     {
       "severity": "medium",
       "program": null,
@@ -18,6 +45,33 @@
       "expected": "not in the feed for this page",
       "shown": "shown",
       "page": "elevationathletics.ca/richmond-hill"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/richmond-hill",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/ridgeway",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "the real page",
+      "shown": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site"
+    },
+    {
+      "severity": "high",
+      "page": "eapickleball.com/sandford",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
     }
   ],
   "pages": [
@@ -75,14 +129,14 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bolton",
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/bowmanville",
@@ -187,7 +241,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/east-gwillimbury",
@@ -227,23 +281,23 @@
     {
       "page": "eabadminton.com/georgina",
       "expected": 4,
-      "cards": 4,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "eapickleball.com/grimsby",
       "expected": 1,
-      "cards": 1,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/guelph",
@@ -331,13 +385,6 @@
     },
     {
       "page": "eapickleball.com/midland",
-      "expected": 1,
-      "cards": 1,
-      "problems": 0,
-      "attempts": 1
-    },
-    {
-      "page": "eapickleball.com/moose-jaw",
       "expected": 1,
       "cards": 1,
       "problems": 0,
@@ -486,36 +533,36 @@
     {
       "page": "eabadminton.com/richmond-hill",
       "expected": 3,
-      "cards": 3,
-      "problems": 0,
-      "attempts": 1
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "attempts": 3
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
       "expected": 13,
       "cards": 14,
       "problems": 1,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/richmond-hill",
       "expected": 5,
-      "cards": 5,
-      "problems": 0,
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
       "attempts": 1
     },
     {
       "page": "eapickleball.com/ridgeway",
       "expected": 2,
-      "cards": 2,
-      "problems": 0,
+      "cards": 0,
+      "error": "checker was served a bot-check page (\"Robot Challenge Screen\") instead of the site",
       "attempts": 1
     },
     {
       "page": "eapickleball.com/sandford",
       "expected": 2,
-      "cards": 2,
-      "problems": 0,
+      "cards": 0,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
       "attempts": 1
     },
     {
