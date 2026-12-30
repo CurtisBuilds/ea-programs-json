@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-29T15:52:53.695Z",
-  "finished_at": "2026-12-29T15:55:43.170Z",
-  "feed_rows": 350,
-  "pages_checked": 88,
-  "cards_expected": 263,
-  "cards_seen": 264,
+  "ran_at": "2026-12-30T08:10:37.982Z",
+  "finished_at": "2026-12-30T08:13:41.824Z",
+  "feed_rows": 313,
+  "pages_checked": 89,
+  "cards_expected": 270,
+  "cards_seen": 271,
   "high": 0,
   "medium": 1,
   "retried_pages": 0,
@@ -144,6 +144,13 @@
       "page": "eapickleball.com/chilliwack",
       "expected": 3,
       "cards": 3,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/cochrane",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
@@ -506,8 +513,8 @@
     },
     {
       "page": "eapickleball.com/sandford",
-      "expected": 2,
-      "cards": 2,
+      "expected": 4,
+      "cards": 4,
       "problems": 0,
       "attempts": 1
     },
@@ -555,8 +562,8 @@
     },
     {
       "page": "eapickleball.com/terrace",
-      "expected": 2,
-      "cards": 2,
+      "expected": 3,
+      "cards": 3,
       "problems": 0,
       "attempts": 1
     },
@@ -583,8 +590,8 @@
     },
     {
       "page": "eapickleball.com/uxbridge",
-      "expected": 2,
-      "cards": 2,
+      "expected": 5,
+      "cards": 5,
       "problems": 0,
       "attempts": 1
     },
