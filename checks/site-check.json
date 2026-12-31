@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-31T08:10:40.981Z",
-  "finished_at": "2026-12-31T08:15:28.749Z",
-  "feed_rows": 311,
-  "pages_checked": 90,
-  "cards_expected": 268,
-  "cards_seen": 267,
+  "ran_at": "2026-12-31T15:30:18.837Z",
+  "finished_at": "2026-12-31T15:34:52.446Z",
+  "feed_rows": 312,
+  "pages_checked": 91,
+  "cards_expected": 269,
+  "cards_seen": 268,
   "high": 2,
   "medium": 1,
   "retried_pages": 1,
@@ -498,6 +498,13 @@
       "page": "eapickleball.com/prince-george",
       "expected": 3,
       "cards": 3,
+      "problems": 0,
+      "attempts": 1
+    },
+    {
+      "page": "eapickleball.com/red-deer",
+      "expected": 1,
+      "cards": 1,
       "problems": 0,
       "attempts": 1
     },
