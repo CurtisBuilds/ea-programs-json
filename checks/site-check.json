@@ -1,32 +1,23 @@
 {
-  "ran_at": "2027-01-01T15:55:51.433Z",
-  "finished_at": "2027-01-01T16:00:26.097Z",
+  "ran_at": "2027-01-02T08:10:45.174Z",
+  "finished_at": "2027-01-02T08:19:00.283Z",
   "feed_rows": 313,
   "pages_checked": 91,
   "cards_expected": 270,
   "cards_seen": 269,
-  "high": 2,
+  "high": 1,
   "medium": 1,
-  "retried_pages": 1,
-  "cleared_by_retry": 0,
+  "retried_pages": 6,
+  "cleared_by_retry": 5,
   "problems": [
     {
       "severity": "high",
-      "program": "EA-PROGRAM-874",
-      "title": "Essa - March Break Sports Camp, ages 6-11",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/camps"
-    },
-    {
-      "severity": "high",
-      "program": "EA-PROGRAM-875",
-      "title": "Newmarket - Multi-Sport Camp, ages 6-12",
-      "field": "card",
-      "expected": "shown on this page",
-      "shown": "missing",
-      "page": "elevationathletics.ca/camps"
+      "page": "elevationathletics.ca/camps",
+      "program": null,
+      "title": null,
+      "field": "page",
+      "expected": "loads",
+      "shown": "page.evaluate: Execution context was destroyed, most likely because of a navigation"
     },
     {
       "severity": "medium",
@@ -72,7 +63,7 @@
       "expected": 6,
       "cards": 6,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/aurora",
@@ -93,7 +84,7 @@
       "expected": 2,
       "cards": 2,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/bolton",
@@ -239,7 +230,7 @@
       "page": "elevationathletics.ca/camps",
       "expected": 2,
       "cards": 0,
-      "problems": 2,
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
       "attempts": 3
     },
     {
@@ -261,14 +252,14 @@
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/georgina",
       "expected": 4,
       "cards": 4,
       "problems": 0,
-      "attempts": 1
+      "attempts": 3
     },
     {
       "page": "eapickleball.com/grimsby",
@@ -520,7 +511,7 @@
       "expected": 3,
       "cards": 3,
       "problems": 0,
-      "attempts": 1
+      "attempts": 2
     },
     {
       "page": "elevationathletics.ca/richmond-hill",
